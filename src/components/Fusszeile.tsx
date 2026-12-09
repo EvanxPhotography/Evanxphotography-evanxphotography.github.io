@@ -9,6 +9,10 @@ import { Magnetisch } from './bewegt';
 import { NAVIGATION } from './Teile';
 import { projekte, site } from '../data';
 import { gsap, useGSAP, wenigerBewegung, scrollenZu } from '../lib/bewegung';
+import { statistikAktiv } from '../lib/statistik';
+import { EinstellungenKnopf } from './StatistikHinweis';
+// Version der Website: bei jedem Commit im letzten Teil um 1 erhöhen (npm version patch --no-git-tag-version)
+import { version } from '../../package.json';
 
 export default function Fusszeile() {
   const schriftzug = useRef<HTMLDivElement>(null);
@@ -117,6 +121,11 @@ export default function Fusszeile() {
                   Datenschutz
                 </TLink>
               </li>
+              {statistikAktiv && (
+                <li>
+                  <EinstellungenKnopf className="text-left hover:underline">Statistik-Einstellungen</EinstellungenKnopf>
+                </li>
+              )}
             </ul>
           </div>
         </nav>
@@ -139,6 +148,8 @@ export default function Fusszeile() {
         <button type="button" onClick={() => scrollenZu(0)} className="ml-auto flex items-center gap-2 hover:underline">
           Nach oben <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
         </button>
+        {/* Versionsnummer, ganz klein in der Ecke */}
+        <span className="absolute right-[var(--spacing-rand)] bottom-1 text-[0.625rem] leading-none text-grau-dunkel">{`V${version}`}</span>
       </div>
     </footer>
   );

@@ -1,6 +1,6 @@
 /* Rahmen jeder Seite: Lader, Kopfzeile, Menü, Inhalt, Footer, Cursor, Körnung.
  * Startet das weiche Scrollen (Lenis) und kümmert sich beim Seitenwechsel um
- * Titel, Scroll-Position, Fokus und Besucherstatistik. */
+ * Titel, Scroll-Position, Fokus und Besucherstatistik (mit Hinweis zur Zustimmung). */
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Outlet, useLocation } from 'react-router';
@@ -15,7 +15,8 @@ import Sicher from './components/Sicher';
 import { gsap, ScrollTrigger, lenisSetzen, wenigerBewegung, nachObenSpringen, imBrowser } from './lib/bewegung';
 import { kopfFuer, kopfAnwenden } from './seo';
 import { restLaden } from './lib/vorladen';
-import { seiteGezeigt } from './lib/statistik';
+import { seiteGezeigt, statistikStarten } from './lib/statistik';
+import StatistikHinweis from './components/StatistikHinweis';
 
 const useIsoLayoutEffect = imBrowser ? useLayoutEffect : useEffect;
 
@@ -56,7 +57,12 @@ export default function Layout() {
     restLaden();
   }, [pathname]);
 
-  // Besucherstatistik: läuft nach dem Effekt oben, Titel und kanonische Adresse stimmen also schon
+  // Besucherstatistik (nur mit Zustimmung, siehe lib/statistik.ts): Zähler laden, wenn früher
+  // zugestimmt wurde. Der zweite Effekt läuft nach dem Effekt oben, Titel und kanonische Adresse
+  // stimmen also schon.
+  useEffect(() => {
+    statistikStarten();
+  }, []);
   useEffect(() => {
     seiteGezeigt(pathname);
   }, [pathname]);
@@ -75,6 +81,9 @@ export default function Layout() {
       <a href="#inhalt" className="sr-only-fokus knopf fixed top-3 left-3 z-[100]">
         Zum Inhalt springen
       </a>
+      <Sicher name="Statistik-Hinweis">
+        <StatistikHinweis />
+      </Sicher>
       <Sicher name="Lader">
         <Lader />
       </Sicher>

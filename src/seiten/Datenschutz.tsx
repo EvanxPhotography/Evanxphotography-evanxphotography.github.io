@@ -1,12 +1,14 @@
 /* Datenschutzerklärung.
  * Grundlage ist der Text der bisherigen Website, angepasst an die neue Technik:
  * Hosting über GitHub Pages, alles (auch Schriften) wird von der eigenen Domain geladen,
- * keine Cookies, kein Speicher im Browser. Besucherstatistik mit GoatCounter (ohne Cookies),
- * solange in seiten.json eine Adresse unter "goatcounter" steht; sonst fällt der Abschnitt weg.
+ * keine Cookies. Besucherstatistik mit GoatCounter (Open Source, ohne Cookies) nur mit Zustimmung
+ * über den Hinweis in components/StatistikHinweis.tsx; die Antwort steht im lokalen Speicher.
+ * Das gilt, solange in seiten.json eine Adresse unter "goatcounter" steht, sonst fällt es weg.
  * Wenn sich daran etwas ändert (z. B. eingebettete Videos), hier nachführen. */
 
 import Rechtstext, { Adresse, type Abschnitt } from '../inhalt/Rechtstext';
-import { site, url } from '../data';
+import { EinstellungenKnopf } from '../components/StatistikHinweis';
+import { site } from '../data';
 
 const STAND = 'Dezember 2026';
 const ANSCHRIFT = [site.name, 'Hauptstrasse 114', '8274 Tägerwilen', 'Schweiz'];
@@ -15,9 +17,12 @@ const ANSCHRIFT = [site.name, 'Hauptstrasse 114', '8274 Tägerwilen', 'Schweiz']
 const GITHUB_DATENSCHUTZ = 'https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement';
 const FORMSPREE_DATENSCHUTZ = 'https://formspree.io/legal/privacy-policy/';
 const GOATCOUNTER_DATENSCHUTZ = 'https://www.goatcounter.com/privacy';
+const GOATCOUNTER_QUELLCODE = 'https://github.com/arp242/goatcounter';
 
 const mitWhatsapp = Boolean(site.whatsapp);
 const mitStatistik = Boolean(site.goatcounter);
+/** Knopf, der im Fliesstext wie ein Link aussieht */
+const LINKKNOPF = 'text-left underline decoration-1 underline-offset-[0.22em] hover:decoration-2';
 
 const ABSCHNITTE: Abschnitt[] = [
   {
@@ -31,7 +36,7 @@ const ABSCHNITTE: Abschnitt[] = [
     inhalt: (
       <p>
         Ich verarbeite personenbezogene Daten nur, soweit dies für den Betrieb dieser Website, zur Bearbeitung von Anfragen und zur technischen Sicherheit
-        erforderlich ist.{mitStatistik && ' Dazu kommt eine Besucherstatistik ohne Cookies (siehe «Besucherstatistik»).'}
+        erforderlich ist.{mitStatistik && ' Dazu kommt, nur mit deiner Zustimmung, eine Besucherstatistik ohne Cookies (siehe «Besucherstatistik»).'}
       </p>
     ),
   },
@@ -63,7 +68,8 @@ const ABSCHNITTE: Abschnitt[] = [
       <p>
         Die Schriften (Archivo und IBM Plex Mono), Skripte und Bilder werden direkt von dieser Website geladen, nicht von fremden Servern. Beim Besuch werden also
         keine Daten an Schriften- oder Skriptanbieter übertragen.
-        {mitStatistik && ' Auch der Zähler für die Besucherstatistik liegt auf dieser Website. Er meldet die Seitenaufrufe an GoatCounter (siehe «Besucherstatistik»).'}
+        {mitStatistik &&
+          ' Auch der Zähler für die Besucherstatistik liegt auf dieser Website. Er wird nur geladen, wenn du zustimmst, und meldet dann die Seitenaufrufe an GoatCounter (siehe «Besucherstatistik»).'}
       </p>
     ),
   },
@@ -120,25 +126,32 @@ const ABSCHNITTE: Abschnitt[] = [
           inhalt: (
             <>
               <p>
-                Damit ich sehe, wie oft die Website besucht wird und welche Seiten aufgerufen werden, nutze ich GoatCounter. Der Dienst wird von Martin Tournoij in
-                Irland betrieben, die Daten liegen auf Servern der Hetzner Online GmbH in Finnland und Deutschland.
+                Wenn du im Hinweis beim ersten Besuch zustimmst, zähle ich mit GoatCounter, wie oft die Website besucht wird und welche Seiten aufgerufen werden.
+                Ohne deine Zustimmung wird der Zähler nicht geladen und nichts gezählt.
               </p>
               <p>
-                Bei jedem Seitenaufruf sendet der Zähler die Adresse und den Titel der Seite, die vorher besuchte Seite und die Bildschirmbreite an GoatCounter. Wie bei
-                jeder Anfrage im Internet erhält GoatCounter dabei auch deine IP-Adresse und die Angaben deines Browsers (z. B. Browser, Betriebssystem und Sprache).
+                GoatCounter ist Open-Source-Software: Der Quellcode ist öffentlich, man kann also nachprüfen, was der Zähler macht (
+                <a href={GOATCOUNTER_QUELLCODE} rel="noreferrer" target="_blank">
+                  github.com/arp242/goatcounter
+                </a>
+                ). Betreiber von goatcounter.com ist Martin Tournoij in Irland, die Daten liegen auf Servern der Hetzner Online GmbH in Finnland und Deutschland.
               </p>
               <p>
-                GoatCounter speichert daraus nur zusammengefasste Zahlen, etwa Aufrufe pro Seite und Stunde, Browser, Betriebssystem, Sprache, Bildschirmbreite und
-                Land. Das Land wird aus der IP-Adresse bestimmt. Deine IP-Adresse und die vollständigen Browser-Angaben werden nicht gespeichert. Damit wiederholte
-                Aufrufe nicht mehrfach als Besuch zählen, hält GoatCounter eine Kennung aus IP-Adresse und Browser-Angaben 8 Stunden lang im Arbeitsspeicher.
+                Bei jedem Seitenaufruf sendet der Zähler die Adresse und den Titel der Seite, die vorher besuchte Seite und die Bildschirmbreite. Wie bei jedem Aufruf
+                einer Website kommen deine IP-Adresse und die Angaben deines Browsers (Browser, Betriebssystem, Sprache) mit.
               </p>
               <p>
-                GoatCounter setzt keine Cookies. Wenn du nicht mitgezählt werden willst, kannst du die{' '}
-                <a href={url('#toggle-goatcounter')}>Zählung in diesem Browser ausschalten</a> (es erscheint eine Bestätigung auf Englisch). Dein Browser merkt sich
-                das im lokalen Speicher; derselbe Link schaltet die Zählung wieder ein.
+                Gespeichert werden nur zusammengefasste Zahlen, zum Beispiel Aufrufe pro Seite und Stunde, woher die Besucher kamen, Browser, Betriebssystem, Sprache,
+                Bildschirmbreite und Land. Das Land wird aus der IP-Adresse bestimmt. Deine IP-Adresse und die vollständigen Browser-Angaben werden nicht gespeichert.
+                Damit ein Besuch nicht doppelt zählt, erkennt GoatCounter wiederholte Aufrufe während 8 Stunden. IP-Adresse und Browser-Angaben bleiben dafür nur im
+                Arbeitsspeicher und kommen nie auf eine Festplatte oder in eine Datenbank.
               </p>
               <p>
-                Weitere Informationen findest du in der Datenschutzerklärung von GoatCounter:{' '}
+                GoatCounter setzt keine Cookies. Deine Auswahl kannst du jederzeit ändern:{' '}
+                <EinstellungenKnopf className={LINKKNOPF}>Statistik-Einstellungen öffnen</EinstellungenKnopf>
+              </p>
+              <p>
+                Mehr dazu in der Datenschutzerklärung von GoatCounter:{' '}
                 <a href={GOATCOUNTER_DATENSCHUTZ} rel="noreferrer" target="_blank">
                   goatcounter.com/privacy
                 </a>
@@ -150,11 +163,12 @@ const ABSCHNITTE: Abschnitt[] = [
     : []),
   {
     id: 'cookies',
-    titel: mitStatistik ? 'Cookies' : 'Cookies und Tracking',
+    titel: mitStatistik ? 'Cookies und lokaler Speicher' : 'Cookies und Tracking',
     inhalt: mitStatistik ? (
       <p>
-        Auf dieser Website werden keine Cookies gesetzt. Die Website speichert auch sonst nichts in deinem Browser, ausser du schaltest die Besucherstatistik für
-        dich ab (siehe «Besucherstatistik»).
+        Diese Website setzt keine Cookies. Im lokalen Speicher deines Browsers steht nur deine Antwort zur Besucherstatistik («ja» oder «nein»), damit die Frage
+        nicht bei jedem Besuch kommt. Du kannst sie jederzeit ändern oder in deinem Browser löschen:{' '}
+        <EinstellungenKnopf className={LINKKNOPF}>Statistik-Einstellungen öffnen</EinstellungenKnopf>
       </p>
     ) : (
       <p>
