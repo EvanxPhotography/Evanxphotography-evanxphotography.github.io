@@ -5,11 +5,15 @@
 
 /* ---------------------------------------------------------------- Hero */
 
-/* --name: Schriftgrösse des Namens. Auf dem Handy füllt WINTER (2.93em breit) die Zeile. */
+/* --name: Schriftgrösse des Namens. Auf dem Handy füllt WINTER (2.93em breit) die Zeile.
+   --frei: Höhe zwischen Kopfzeile und Oberkante von EVAN. Auf dem Handy passt die Blende
+   in diesen Platz, damit sie den Namen nicht verdeckt, auch wenn Safari-Leisten den
+   Bildschirm kürzer machen. */
 .start-hero {
   --name: calc((100vw - 2 * var(--spacing-rand)) / 2.96);
   --unten: calc(var(--spacing-rand) + 3.6rem);
-  --blende: min(92vw, 50svh);
+  --frei: calc(max(640px, 100svh) - var(--spacing-kopf) - var(--unten) - 1.7 * var(--name) - 1rem);
+  --blende: min(92vw, max(12rem, var(--frei)));
 }
 @media (min-width: 768px) {
   .start-hero {
@@ -49,7 +53,8 @@
   width: var(--blende);
   height: var(--blende);
   left: calc(50% - var(--blende) / 2);
-  top: calc(var(--spacing-kopf) + 9.25rem);
+  /* im freien Platz senkrecht in der Mitte */
+  top: calc(var(--spacing-kopf) + max(0px, (var(--frei) - var(--blende)) / 2));
 }
 @media (min-width: 768px) {
   .start-blende {

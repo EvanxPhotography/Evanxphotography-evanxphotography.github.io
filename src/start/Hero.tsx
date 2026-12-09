@@ -263,7 +263,7 @@ export default function Hero() {
         aria-hidden="true"
       >
         <div data-reveal="">
-          <div className="label flex items-center gap-3 text-grau">
+          <div className="label flex items-center gap-3 text-grau max-md:flex-row-reverse">
             <span className="overflow-hidden">
               <span data-label="" className="block">
                 Blende
@@ -272,7 +272,7 @@ export default function Hero() {
             <span data-linie="" className="h-px flex-1 origin-left bg-weiss/40" />
           </div>
           <div className="overflow-hidden">
-            <p data-label="" className="mt-1 font-mono text-[clamp(1.9rem,3.4vw,3.25rem)] leading-none font-medium tracking-[-0.02em] text-eis tabular-nums">
+            <p data-label="" className="mt-1 font-mono max-md:text-right text-[clamp(1.9rem,3.4vw,3.25rem)] leading-none font-medium tracking-[-0.02em] text-eis tabular-nums">
               f/<span ref={zahl}>{START_ZAHL}</span>
             </p>
           </div>
