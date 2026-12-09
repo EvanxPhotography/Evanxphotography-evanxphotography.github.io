@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Name, Kontakt und Texte für Titel und Vorschau jeder Seite. Beschreibungen sollten 140 bis 160 Zeichen lang sein. weiterleitungen: alte Adressen der früheren Website und wohin sie jetzt führen. goatcounter: Adresse für die Besucherstatistik, leer = keine Statistik.",
+  "_hinweis": "Name, Kontakt und Texte für Titel und Vorschau jeder Seite. Beschreibungen sollten 140 bis 160 Zeichen lang sein. weiterleitungen: alte Adressen der früheren Website und wohin sie jetzt führen. goatcounter: Adresse für die Besucherstatistik, leer = keine Statistik. version: steht klein unten rechts in der Fusszeile; Aufbau Hauptversion.grösseres Redesign.kleineres Redesign.kleine Änderungen. Bei jedem Commit mit kleinen Änderungen die letzte Zahl um 1 erhöhen (2.1.2.1 → 2.1.2.2), bei einem Redesign die passende Zahl erhöhen, die Zahlen dahinter fallen weg (2.1.2.4 → 2.1.3).",
   "website": "https://evanxphotography.com",
   "marke": "evanxphotography",
   "name": "Evan Winter",
@@ -10,6 +10,7 @@
   "formspree": "https://formspree.io/f/xeeljpyv",
   "goatcounter": "https://evanw.goatcounter.com/count",
   "jahr": "2026",
+  "version": "2.1.2.2",
   "startseite": {
     "titelbild": "felix-jaehn/ew-01821",
     "lieblingsbilder": [

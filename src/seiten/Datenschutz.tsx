@@ -148,7 +148,7 @@ const ABSCHNITTE: Abschnitt[] = [
               </p>
               <p>
                 GoatCounter setzt keine Cookies. Deine Auswahl kannst du jederzeit ändern:{' '}
-                <EinstellungenKnopf className={LINKKNOPF}>Statistik-Einstellungen öffnen</EinstellungenKnopf>
+                <EinstellungenKnopf className={LINKKNOPF}>Cookie-Einstellungen öffnen</EinstellungenKnopf>
               </p>
               <p>
                 Mehr dazu in der Datenschutzerklärung von GoatCounter:{' '}
@@ -166,9 +166,9 @@ const ABSCHNITTE: Abschnitt[] = [
     titel: mitStatistik ? 'Cookies und lokaler Speicher' : 'Cookies und Tracking',
     inhalt: mitStatistik ? (
       <p>
-        Diese Website setzt keine Cookies. Im lokalen Speicher deines Browsers steht nur deine Antwort zur Besucherstatistik («ja» oder «nein»), damit die Frage
-        nicht bei jedem Besuch kommt. Du kannst sie jederzeit ändern oder in deinem Browser löschen:{' '}
-        <EinstellungenKnopf className={LINKKNOPF}>Statistik-Einstellungen öffnen</EinstellungenKnopf>
+        Diese Website setzt keine Cookies. Im lokalen Speicher deines Browsers steht nur deine Auswahl zur Besucherstatistik, damit der Cookie-Hinweis nicht bei
+        jedem Besuch kommt. Du kannst sie jederzeit ändern oder in deinem Browser löschen:{' '}
+        <EinstellungenKnopf className={LINKKNOPF}>Cookie-Einstellungen öffnen</EinstellungenKnopf>
       </p>
     ) : (
       <p>

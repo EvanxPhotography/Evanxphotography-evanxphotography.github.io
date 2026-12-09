@@ -16,6 +16,9 @@ import './start.css';
 
 // Eigenes Chunk mit three.js, wird nur im Browser und nur bei Bedarf geladen
 const BlendeSzene = lazy(() => import('../three/BlendeSzene'));
+/** Länger wartet die Ladeanimation nicht auf die 3D-Blende. Kommt sie später,
+ *  steht bis dahin die SVG-Blende da und die 3D-Blende blendet weich darüber. */
+const DREI_HOECHSTENS_MS = 4000;
 
 /** Öffnung oben auf der Seite: f/5.6 */
 const START_OFFEN = 0.5;
@@ -69,8 +72,10 @@ export default function Hero() {
     );
     dreiGeladen.current = fertig;
     setDrei(true);
+    const uhr = window.setTimeout(() => fertig(), DREI_HOECHSTENS_MS);
     // Verschwindet der Hero vorher, soll die Ladeanimation nicht weiter auf ihn warten
     return () => {
+      window.clearTimeout(uhr);
       abmelden();
       fertig();
     };
@@ -244,7 +249,10 @@ export default function Hero() {
             <div className={`absolute -inset-[14%] transition-opacity duration-1000 ease-[var(--ease-raus)] ${bereit ? 'opacity-100' : 'opacity-0'}`}>
               <Sicher name="Blende 3D" ersatz={<Ausfall onAusfall={onVerloren} />}>
                 <Suspense fallback={null}>
-                  <BlendeSzene zustand={zustand} aktiv={sichtbar} schmal={schmal} onBereit={onBereit} onVerloren={onVerloren} />
+                  {/* Die ersten Bilder immer zeichnen, auch wenn der Hero nicht im Bild ist (z. B. nach
+                      Neuladen weiter unten): Erst dann ist die 3D-Blende bereit und die Ladeanimation
+                      wartet nicht vergeblich. Danach läuft sie nur, solange der Hero sichtbar ist. */}
+                  <BlendeSzene zustand={zustand} aktiv={sichtbar || !bereit} schmal={schmal} onBereit={onBereit} onVerloren={onVerloren} />
                 </Suspense>
               </Sicher>
             </div>

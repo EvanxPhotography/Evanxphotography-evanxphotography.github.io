@@ -137,6 +137,8 @@ export const site = {
   /** leer = keine Besucherstatistik (Zähler und Abschnitt in der Datenschutzerklärung fallen weg) */
   goatcounter: seitenJson.goatcounter,
   jahr: seitenJson.jahr,
+  /** Version der Website, z. B. 2.1.2.2 (Aufbau siehe _hinweis in seiten.json) */
+  version: seitenJson.version,
 };
 
 /** Die Lieblingsbilder (Startseite) */
