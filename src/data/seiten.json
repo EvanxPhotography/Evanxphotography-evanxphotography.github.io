@@ -1,0 +1,113 @@
+{
+  "_hinweis": "Name, Kontakt und Texte für Titel und Vorschau jeder Seite. Beschreibungen sollten 140 bis 160 Zeichen lang sein. weiterleitungen: alte Adressen der früheren Website und wohin sie jetzt führen.",
+  "website": "https://evanxphotography.com",
+  "marke": "evanxphotography",
+  "name": "Evan Winter",
+  "email": "evan_winter@icloud.com",
+  "instagram": "https://instagram.com/evanxphotography",
+  "instagramName": "@evanxphotography",
+  "whatsapp": "",
+  "formspree": "https://formspree.io/f/xeeljpyv",
+  "jahr": "2026",
+  "startseite": {
+    "titelbild": "felix-jaehn/ew-01821",
+    "lieblingsbilder": [
+      "felix-jaehn/ew-01643",
+      "godi-amriswil/ew-08336",
+      "godi-amriswil/ew-08656",
+      "seenachtsfest-konstanz/ew-00326",
+      "seenachtsfest-konstanz-feuerwerk/ew-00968"
+    ]
+  },
+  "hintergruende": [
+    "seenachtsfest-konstanz-feuerwerk/ew-01067",
+    "felix-jaehn/ew-01821",
+    "seenachtsfest-konstanz/ew-00326",
+    "start-up-gottesdienst/ew-00802",
+    "fantastical-kreuzlingen/ew-09972"
+  ],
+  "portrait": {
+    "bild": "ueber-mich/evan-winter",
+    "alt": "Evan Winter steht oben auf einer Aussentreppe und schaut durch die Kamera."
+  },
+  "seiten": {
+    "404": {
+      "titel": "Seite nicht gefunden | Evan Winter",
+      "beschreibung": "Diese Seite gibt es nicht.",
+      "ogBild": "felix-jaehn/ew-01821",
+      "noindex": true
+    },
+    "start": {
+      "titel": "Evan Winter | Fotograf am Bodensee und im Thurgau",
+      "beschreibung": "Evan Winter ist 16 und fotografiert am Bodensee und im Thurgau, meistens Konzerte und Gottesdienste in Kreuzlingen, Konstanz und Amriswil.",
+      "ogBild": "felix-jaehn/ew-01821"
+    },
+    "projekte": {
+      "titel": "Projekte | Evan Winter, Fotograf am Bodensee",
+      "beschreibung": "Alle Fotoprojekte von Evan Winter aus dem Jahr 2026: Felix Jaehn, Seenachtsfest Konstanz, Fantastical Kreuzlingen und Gottesdienste im Thurgau.",
+      "ogBild": "seenachtsfest-konstanz-feuerwerk/ew-01067"
+    },
+    "bilder": {
+      "titel": "Alle Bilder | Evan Winter, Fotograf am Bodensee",
+      "beschreibung": "Alle Bilder aus den Projekten von Evan Winter: Konzerte und Feste am Bodensee, Gottesdienste im Thurgau.",
+      "ogBild": "fantastical-kreuzlingen/ew-09972"
+    },
+    "ueber-mich": {
+      "titel": "Über mich | Evan Winter, Fotograf am Bodensee",
+      "beschreibung": "Evan Winter ist 16 und fotografiert seit ein paar Jahren, meistens an Konzerten und in Gottesdiensten am Bodensee. Daneben macht er eine Informatik-Ausbildung.",
+      "ogBild": "ueber-mich/evan-winter"
+    },
+    "kontakt": {
+      "titel": "Kontakt und Anfrage | Evan Winter, Fotograf am Bodensee",
+      "beschreibung": "Du brauchst Fotos für einen Anlass in Kreuzlingen, Konstanz, Amriswil oder Umgebung? Schreib Evan Winter über das Formular, per E-Mail oder auf Instagram.",
+      "ogBild": "godi-kreuzlingen/ew-02095"
+    },
+    "impressum": {
+      "titel": "Impressum | Evan Winter",
+      "beschreibung": "Impressum von evanxphotography.com: Angaben zum Betreiber Evan Winter, Kontakt per E-Mail und Hinweise zu Haftung und Urheberrecht.",
+      "ogBild": "felix-jaehn/ew-01821",
+      "noindex": true
+    },
+    "datenschutz": {
+      "titel": "Datenschutz | Evan Winter",
+      "beschreibung": "Datenschutzerklärung von evanxphotography.com: welche Daten beim Besuch und beim Kontaktformular (Formspree) verarbeitet werden und welche Rechte du hast.",
+      "ogBild": "felix-jaehn/ew-01821",
+      "noindex": true
+    },
+    "danke": {
+      "titel": "Danke | Evan Winter",
+      "beschreibung": "Danke für deine Nachricht.",
+      "ogBild": "felix-jaehn/ew-01821",
+      "noindex": true
+    }
+  },
+  "weiterleitungen": {
+    "index.html": "/",
+    "Danke.html": "/danke/",
+    "danke.html": "/danke/",
+    "bilder.html": "/bilder/",
+    "datenschutz.html": "/datenschutz/",
+    "impressum.html": "/impressum/",
+    "kontakt.html": "/kontakt/",
+    "ueber-mich.html": "/ueber-mich/",
+    "galerie.html": "/projekte/",
+    "projekte.html": "/projekte/",
+    "projekte-castell-gottesdienst.html": "/projekte/",
+    "projekte-hsg-konstanz.html": "/projekte/",
+    "galerie-felix-jaehn.html": "/projekte/felix-jaehn/",
+    "galerie-feuerwerk.html": "/projekte/seenachtsfest-konstanz/",
+    "galerie-seenachtsfest-konstanz.html": "/projekte/seenachtsfest-konstanz/",
+    "galerie-events.html": "/bilder/",
+    "galerie-konzert.html": "/bilder/",
+    "galerie-landschaft.html": "/bilder/",
+    "galerie-persoenliche-projekte.html": "/bilder/",
+    "galerie-portraits.html": "/bilder/",
+    "galerie-sport.html": "/bilder/",
+    "projekte-felix-jaehn.html": "/projekte/felix-jaehn/",
+    "projekte-fantastical-kreuzlingen.html": "/projekte/fantastical-kreuzlingen/",
+    "projekte-start-up-gottesdienst.html": "/projekte/start-up-gottesdienst/",
+    "projekte-seenachtsfest-konstanz.html": "/projekte/seenachtsfest-konstanz/",
+    "projekte-godi-kreuzlingen.html": "/projekte/godi-kreuzlingen/",
+    "projekte-godi-amriswil.html": "/projekte/godi-amriswil/"
+  }
+}

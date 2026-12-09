@@ -1,0 +1,404 @@
+/* evanxphotography – Designsystem
+   ----------------------------------------------------------------------------
+   Alle Farben, Schriften, Grössen und Bewegungen sind hier zentral definiert.
+   Tailwind v4 macht aus jedem Eintrag in @theme eine CSS-Variable und passende
+   Klassen (z. B. --color-eis → bg-eis, text-eis, border-eis).
+
+   Grundregeln:
+   - Hellblau (eis) ist Akzent oder ganze Fläche, nie ein Verlauf.
+   - Kanten sind gerade. Kein border-radius, keine weichen Schatten, kein Glas.
+   - Headlines: Archivo, schmal (font-stretch 62 %) und schwer, in Grossbuchstaben.
+   - Technische Beschriftungen: IBM Plex Mono, klein, Grossbuchstaben.
+   ---------------------------------------------------------------------------- */
+
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource/ibm-plex-mono/latin-400.css';
+@import '@fontsource/ibm-plex-mono/latin-500.css';
+@import 'lenis/dist/lenis.css';
+
+@theme {
+  /* Farben */
+  --color-schwarz: #0a0a0a; /* Deep Black: Grundfläche */
+  --color-stahl: #151a20; /* Dark Steel: zweite dunkle Fläche */
+  --color-stahl-hell: #222a33; /* Linien und Flächen auf Stahl */
+  --color-eis: #89cff0; /* Ice Blue: Hauptakzent */
+  --color-hell: #b5e3ff; /* Light Blue: zweiter Akzent, Hover */
+  --color-weiss: #f4f5f7; /* Off-White: Text auf dunkel, helle Flächen */
+  --color-grau: #8c98a5; /* Nebentext auf dunkel (Kontrast 6,9:1 auf schwarz) */
+  --color-grau-dunkel: #4f5964; /* Nebentext auf weiss/eis (Kontrast > 6:1) */
+  --color-linie: rgb(244 245 247 / 0.16); /* Rasterlinien auf dunkel */
+  --color-linie-dunkel: rgb(10 10 10 / 0.18); /* Rasterlinien auf hell */
+
+  /* Schriften */
+  --font-sans: 'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Typo-Skala (fliessend mit clamp) */
+  --text-mega: clamp(4.25rem, 21vw, 24rem); /* Name im Hero, Footer-Schriftzug */
+  --text-giga: clamp(3.25rem, 12vw, 13rem); /* Seitentitel */
+  --text-display: clamp(2.5rem, 7.5vw, 8rem); /* Abschnittstitel */
+  --text-titel: clamp(1.75rem, 3.6vw, 3.5rem); /* Zwischentitel, Projektnamen */
+  --text-lead: clamp(1.25rem, 2.1vw, 1.9rem); /* Einleitungen */
+  --text-label: 0.75rem; /* Mono-Beschriftungen */
+
+  /* Bewegung */
+  --ease-schnitt: cubic-bezier(0.77, 0, 0.18, 1); /* harte Ein- und Ausfahrt, für Masken */
+  --ease-raus: cubic-bezier(0.16, 1, 0.3, 1); /* schnelles Abbremsen, für Reveals */
+
+  /* Raster */
+  --spacing-rand: clamp(1rem, 3.2vw, 3rem); /* Seitenrand links und rechts */
+  --spacing-kopf: 4.5rem; /* Höhe der Kopfzeile */
+}
+
+/* Gleiche Werte als normale Variablen für JavaScript (GSAP, Three.js) */
+:root {
+  --ease-schnitt-js: 0.77, 0, 0.18, 1;
+  /* Höhe der schwarzen Kopfleiste (sichtbare Leiste; --spacing-kopf ist der Abstand, den die Seiten darunter lassen) */
+  --kopf-leiste: 3.5rem;
+  color-scheme: dark;
+}
+@media (min-width: 40rem) {
+  :root {
+    --kopf-leiste: 4rem;
+  }
+}
+
+/* ---------------------------------------------------------------- Basis */
+
+@layer base {
+  html {
+    /* Sprünge zu Ankern (z. B. /kontakt/#anfrage) nicht unter der Kopfleiste enden lassen */
+    scroll-padding-top: calc(var(--kopf-leiste) + 1rem);
+    background: var(--color-schwarz);
+    color: var(--color-weiss);
+    font-family: var(--font-sans);
+    font-stretch: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100svh;
+    background: var(--color-schwarz);
+    overflow-x: clip;
+  }
+  ::selection {
+    background: var(--color-eis);
+    color: var(--color-schwarz);
+  }
+  img,
+  svg,
+  video,
+  canvas {
+    display: block;
+    max-width: 100%;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  button {
+    cursor: pointer;
+  }
+  /* Fokus: hellblaue Linie mit schwarzem Rand, sichtbar auf jeder Fläche */
+  :focus-visible {
+    outline: 2px solid var(--color-eis);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 5px var(--color-schwarz);
+  }
+  .auf-hell :focus-visible,
+  .auf-hell:focus-visible {
+    outline-color: var(--color-schwarz);
+    box-shadow: 0 0 0 5px var(--color-eis);
+  }
+}
+
+/* ---------------------------------------------------------------- Bausteine */
+
+@layer components {
+  /* Grosse Headline: schmal, schwer, Grossbuchstaben */
+  .display {
+    font-family: var(--font-sans);
+    font-stretch: 62%;
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 0.84;
+    letter-spacing: -0.005em;
+  }
+  /* Etwas breitere Variante für Zwischentitel */
+  .display-breit {
+    font-stretch: 88%;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 0.92;
+    letter-spacing: -0.01em;
+  }
+  /* Nur Umriss, Füllung transparent */
+  /* Füllung durchsichtig, Kontur in der Textfarbe (text-weiss, text-schwarz …) */
+  .umriss {
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: max(1px, 0.012em) currentColor;
+    paint-order: stroke fill;
+  }
+  .umriss-eis {
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: max(1px, 0.012em) var(--color-eis);
+    paint-order: stroke fill;
+  }
+  /* Kleine technische Beschriftung */
+  .label {
+    font-family: var(--font-mono);
+    font-size: var(--text-label);
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  /* Lauftext */
+  .fliesstext {
+    font-size: clamp(1.0625rem, 1.15vw, 1.25rem);
+    line-height: 1.55;
+    font-stretch: 100%;
+    max-width: 62ch;
+  }
+  .fliesstext p + p {
+    margin-top: 1em;
+  }
+  .fliesstext a,
+  a.unterstrichen {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+  }
+  .fliesstext a:hover,
+  a.unterstrichen:hover {
+    text-decoration-thickness: 2px;
+  }
+  /* Seitenrand */
+  .rand {
+    padding-inline: var(--spacing-rand);
+  }
+  /* Sichtbares 12er-Raster als Hintergrund (Linien) */
+  .raster-linien {
+    background-image: linear-gradient(to right, var(--color-linie) 1px, transparent 1px);
+    background-size: calc((100% - 2 * var(--spacing-rand)) / 12) 100%;
+    background-position: var(--spacing-rand) 0;
+    background-repeat: repeat-x;
+  }
+  .auf-hell .raster-linien,
+  .raster-linien.auf-hell {
+    background-image: linear-gradient(to right, var(--color-linie-dunkel) 1px, transparent 1px);
+  }
+  /* Kantiger Knopf mit harter Kante, wie ein Startnummernschild */
+  .knopf {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.05rem 1.5rem;
+    background: var(--color-eis);
+    color: var(--color-schwarz);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border: 2px solid var(--color-schwarz);
+    box-shadow: 5px 5px 0 var(--color-weiss);
+    transition:
+      transform 0.25s var(--ease-raus),
+      box-shadow 0.25s var(--ease-raus),
+      background-color 0.2s;
+  }
+  .knopf:hover {
+    background: var(--color-hell);
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0 var(--color-weiss);
+  }
+  .knopf:active {
+    transform: translate(3px, 3px);
+    box-shadow: 2px 2px 0 var(--color-weiss);
+  }
+  .auf-hell .knopf {
+    background: var(--color-schwarz);
+    color: var(--color-weiss);
+    box-shadow: 5px 5px 0 var(--color-eis);
+  }
+  .auf-hell .knopf:hover {
+    background: var(--color-stahl);
+    box-shadow: 7px 7px 0 var(--color-eis);
+  }
+  /* Schräger Anschnitt an Abschnittskanten (Motorsport-Linie) */
+  .schnitt-oben {
+    clip-path: polygon(0 4vw, 100% 0, 100% 100%, 0 100%);
+  }
+  .schnitt-unten {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 4vw));
+  }
+  /* Nur für Screenreader */
+  .sr-only-fokus:not(:focus):not(:focus-within) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* ---------------------------------------------------------------- Körnung */
+/* Feines Rauschen über allem, als SVG im CSS, ohne zusätzliche Datei */
+.koernung {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------------------------------------------------------------- Bilder */
+
+.bild {
+  position: relative;
+  overflow: hidden;
+}
+.bild img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.6s var(--ease-raus);
+}
+.bild img.geladen,
+.kein-js .bild img,
+html:not(.js) .bild img {
+  opacity: 1;
+}
+
+/* ---------------------------------------------------------------- Text-Reveal */
+/* Mit JavaScript werden [data-reveal]-Texte erst versteckt und dann animiert eingeblendet.
+   Fällt JavaScript aus, zeigt eine CSS-Animation sie nach 2,5 s trotzdem an. */
+.js [data-reveal]:not(.reveal-bereit) {
+  visibility: hidden;
+  animation: notfall-zeigen 0s 2.5s forwards;
+}
+@keyframes notfall-zeigen {
+  to {
+    visibility: visible;
+  }
+}
+/* Maske je Zeile: oben und unten etwas Luft, damit Umlaut-Punkte und Unterlängen
+   bei der engen Zeilenhöhe der Headlines nicht abgeschnitten werden */
+.reveal-zeile {
+  overflow: clip;
+  padding-top: 0.16em;
+  margin-top: -0.16em;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+/* ---------------------------------------------------------------- Ladeanimation */
+/* Wird im HTML mitgeliefert, aber nur mit html.ladet angezeigt (siehe index.html).
+   Kommt das JavaScript nicht an, verschwindet sie nach 8 s von selbst. Sobald das
+   Skript läuft (html.lader-js), entscheidet es selbst (siehe Lader.tsx). */
+.lader {
+  display: none;
+}
+.ladet .lader {
+  display: flex;
+}
+.ladet:not(.lader-js) .lader {
+  animation: lader-notfall 0.4s 8s forwards;
+}
+@keyframes lader-notfall {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* ---------------------------------------------------------------- Eigener Cursor */
+@media (hover: hover) and (pointer: fine) {
+  .cursor-aktiv,
+  .cursor-aktiv a,
+  .cursor-aktiv button,
+  .cursor-aktiv [role='button'] {
+    cursor: none;
+  }
+  /* In Formularfeldern bleibt der normale Textcursor */
+  .cursor-aktiv input,
+  .cursor-aktiv textarea,
+  .cursor-aktiv select,
+  .cursor-aktiv label {
+    cursor: auto;
+  }
+}
+
+/* ---------------------------------------------------------------- Laufschrift */
+@keyframes laufen {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* ---------------------------------------------------------------- Weniger Bewegung */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js [data-reveal]:not(.reveal-bereit) {
+    visibility: visible;
+    animation: none;
+  }
+}
+
+/* ---------------------------------------------------------------- Cursor-Zustände */
+.cursor-rahmen {
+  width: 34px;
+  height: 34px;
+}
+.cursor-rahmen[data-zustand='link'] {
+  width: 58px;
+  height: 58px;
+  background: rgb(137 207 240 / 0.14);
+}
+.cursor-rahmen[data-zustand='text'] {
+  width: auto;
+  height: 36px;
+  background: var(--color-eis);
+  border-color: var(--color-schwarz);
+}
+.cursor-rahmen[data-zustand='feld'] {
+  opacity: 0;
+}
+.cursor-rahmen:not([data-zustand='text']) span {
+  display: none;
+}
+/* Auf hellem Hintergrund schwarz statt hellblau (siehe Cursor.tsx) */
+.cursor-hell .cursor-punkt {
+  background: var(--color-schwarz);
+}
+.cursor-hell .cursor-rahmen {
+  border-color: var(--color-schwarz);
+}
+.cursor-hell .cursor-rahmen[data-zustand='link'] {
+  background: rgb(10 10 10 / 0.1);
+}
+.cursor-hell .cursor-rahmen[data-zustand='text'] {
+  background: var(--color-schwarz);
+  border-color: var(--color-schwarz);
+  color: var(--color-weiss);
+}
+
+/* Hauptinhalt bekommt nach Seitenwechsel den Fokus (für Screenreader), ohne sichtbaren Rahmen */
+#inhalt:focus {
+  outline: none;
+  box-shadow: none;
+}

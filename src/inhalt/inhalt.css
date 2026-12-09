@@ -1,0 +1,82 @@
+@reference "../styles/index.css";
+
+/* Zusätze für Über mich, Kontakt, Rechtstexte, Danke und 404.
+   Nur, was mit Tailwind-Klassen allein nicht geht. */
+
+/* ---------------------------------------------------------------- Titel */
+
+/* ---------------------------------------------------------------- Formular */
+
+/* Vom Browser ausgefüllte Felder (Autofill) nicht gelb/blau einfärben */
+.feld:-webkit-autofill,
+.feld:-webkit-autofill:hover,
+.feld:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--color-weiss);
+  caret-color: var(--color-weiss);
+  box-shadow: 0 0 0 100px var(--color-stahl) inset;
+  transition: background-color 9999s;
+}
+
+/* Kalender-Symbol im Datumsfeld etwas grösser und gut klickbar */
+.feld::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.85;
+  padding: 0.25rem;
+}
+.feld::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+/* Leeres Datumsfeld wie ein Platzhalter (grau), ausgefüllt weiss */
+.feld[type='date']:invalid,
+.feld[type='date'][data-leer='true'] {
+  color: var(--color-grau);
+}
+
+/* ---------------------------------------------------------------- Häufige Fragen */
+
+.frage > summary {
+  list-style: none;
+}
+.frage > summary::-webkit-details-marker {
+  display: none;
+}
+/* Antwort fährt kurz herein (bei "weniger Bewegung" sofort da, siehe index.css) */
+.frage[open] > .frage-antwort {
+  animation: frage-auf 0.55s var(--ease-raus);
+}
+@keyframes frage-auf {
+  from {
+    opacity: 0;
+    transform: translateY(-0.75rem);
+  }
+}
+
+/* ---------------------------------------------------------------- Zielflagge (Danke) */
+
+/* Schachbrett aus harten Kanten, kein weicher Verlauf */
+.zielflagge {
+  background-image: repeating-conic-gradient(var(--color-eis) 0 25%, var(--color-schwarz) 0 50%);
+  background-size: var(--feld, 2rem) var(--feld, 2rem);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .zielflagge-faehrt {
+    animation: flagge-fahren 2.4s linear infinite;
+  }
+}
+@keyframes flagge-fahren {
+  to {
+    background-position: calc(var(--feld, 2rem) * 2) 0;
+  }
+}
+
+/* ---------------------------------------------------------------- Rechtstexte */
+
+/* Adressen nicht kursiv */
+.rechtstext address {
+  font-style: normal;
+}
+.rechtstext h2:focus,
+.rechtstext section:focus {
+  outline: none;
+  box-shadow: none;
+}

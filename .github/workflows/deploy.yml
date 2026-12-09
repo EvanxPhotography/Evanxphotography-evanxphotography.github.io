@@ -1,0 +1,68 @@
+# Website bauen und auf GitHub Pages veröffentlichen
+# -----------------------------------------------------------------------------
+# Läuft bei jedem Push auf main und lässt sich unter "Actions" auch von Hand starten.
+# Gebaut wird mit npm run build, veröffentlicht wird der Ordner dist/.
+#
+# Einmalig in GitHub einstellen:
+#   Settings → Pages → Build and deployment → Source: "GitHub Actions"
+#   (nicht mehr "Deploy from a branch": sonst zeigt GitHub den Quellcode statt der fertigen Website)
+#   Die eigene Domain evanxphotography.com bleibt dort unter "Custom domain" eingetragen.
+#   Die Datei public/CNAME ist schon vorhanden und landet beim Bauen in dist/.
+
+name: Website veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Nur lesen im Repository, schreiben nur auf Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Immer nur eine Veröffentlichung gleichzeitig; eine laufende wird nicht abgebrochen
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code holen
+        uses: actions/checkout@v4
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Pakete installieren
+        run: npm ci
+
+      # Prüft TypeScript, baut die Website und rendert jede Seite als HTML vor (scripts/prerender.mjs).
+      # Die Bilder in public/fotos/ sind schon fertig im Repository, "npm run bilder" läuft hier nicht.
+      - name: Website bauen
+        run: npm run build
+
+      - name: Pages vorbereiten
+        uses: actions/configure-pages@v5
+
+      - name: Ergebnis hochladen
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Auf GitHub Pages veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,932 @@
+{
+  "_hinweis": "Einzige Quelle für alle Projektangaben. Die Reihenfolge hier ist die Reihenfolge auf der Website (Nummern 01, 02 …) und bei Vorheriges/Nächstes Projekt. Bild-Schlüssel = Ordner/Dateiname in Kleinbuchstaben ohne Endung, wie in originale/. Felder unter todo werden nirgends angezeigt, sie sind offene Fragen. Nach neuen Bildern: npm run bilder.",
+  "projekte": [
+    {
+      "slug": "felix-jaehn",
+      "titel": "Felix Jaehn",
+      "jahr": "2026",
+      "datum": "8. August 2026",
+      "ort": "Konstanz",
+      "kategorie": "Event- und Konzertfotografie",
+      "kurztext": "Konzert von Felix Jaehn in Konstanz: viel Nebel, wenig Licht.",
+      "beschreibung": "Fotos vom Konzert von Felix Jaehn in Konstanz am 8. August 2026. Viel Nebel und wenig Licht, die meisten Bilder sind aus dem Publikum heraus entstanden.",
+      "story": [
+        "Ich habe das Konzert von Felix Jaehn am 8. August 2026 in Konstanz fotografiert. Die Bilder sind kurz vor Mitternacht entstanden: viel Nebel, wenig Licht, und ab und zu schoss eine Flamme hoch. Die meisten Fotos habe ich aus dem Publikum heraus gemacht."
+      ],
+      "todo": [
+        "Bei welcher Veranstaltung bzw. auf welcher Bühne in Konstanz war das Konzert? Hast du im Auftrag fotografiert (z. B. für den Veranstalter)?"
+      ],
+      "titelbild": {
+        "bild": "felix-jaehn/ew-01695",
+        "alt": "Felix Jaehn reckt am DJ-Pult beide Arme hoch, um ihn rote Lichtbögen."
+      },
+      "vorschaubild": "felix-jaehn/ew-01695",
+      "bilder": [
+        {
+          "bild": "felix-jaehn/ew-01548",
+          "alt": "Felix Jaehn hebt am DJ-Pult einen Arm, hinter ihm eine helle Leinwand in rosa Licht."
+        },
+        {
+          "bild": "felix-jaehn/ew-01562",
+          "alt": "Felix Jaehn mit Kappe und Sonnenbrille am DJ-Pult in violettem Licht."
+        },
+        {
+          "bild": "felix-jaehn/ew-01596",
+          "alt": "Felix Jaehn mit Kopfhörern am Pult, im dunklen Hintergrund ein roter Lichtbogen."
+        },
+        {
+          "bild": "felix-jaehn/ew-01615",
+          "alt": "Blick über das Publikum auf die Bühne mit Traversen, Nebel und Gegenlicht."
+        },
+        {
+          "bild": "felix-jaehn/ew-01642",
+          "alt": "Felix Jaehn am Pult, ein Scheinwerfer strahlt von hinten durch den Nebel."
+        },
+        {
+          "bild": "felix-jaehn/ew-01643",
+          "alt": "Bühne in rosa Licht, im Vordergrund die dunklen Umrisse von Köpfen im Publikum."
+        },
+        {
+          "bild": "felix-jaehn/ew-01646",
+          "alt": "Felix Jaehn am Pult zwischen Scheinwerfern, vorne Umrisse von Zuschauern."
+        },
+        {
+          "bild": "felix-jaehn/ew-01649",
+          "alt": "Bühne in orangem Licht, Lichtstrahlen gehen durch den Nebel, Felix Jaehn am Pult."
+        },
+        {
+          "bild": "felix-jaehn/ew-01651",
+          "alt": "Felix Jaehn am Pult in orangem Licht, eine Hand an der Kappe, von links ein Scheinwerferstrahl."
+        },
+        {
+          "bild": "felix-jaehn/ew-01668",
+          "alt": "Felix Jaehn am Pult in rotem Licht."
+        },
+        {
+          "bild": "felix-jaehn/ew-01676",
+          "alt": "Felix Jaehn klein am Pult, rundherum rote Lichtkreise."
+        },
+        {
+          "bild": "felix-jaehn/ew-01694",
+          "alt": "Rote Lichtspirale, in der Mitte klein die Bühne."
+        },
+        {
+          "bild": "felix-jaehn/ew-01773",
+          "alt": "Publikum drängt sich am Absperrgitter vor der Bühne, einige filmen mit dem Handy."
+        },
+        {
+          "bild": "felix-jaehn/ew-01821",
+          "alt": "Felix Jaehn mit erhobenen Armen auf der Bühne in blauem Licht, davor das Publikum."
+        },
+        {
+          "bild": "felix-jaehn/ew-01850",
+          "alt": "Felix Jaehn am Pult vor einer hellen LED-Wand, blaues Licht und Nebel."
+        },
+        {
+          "bild": "felix-jaehn/ew-01851",
+          "alt": "Felix Jaehn am Pult in blauem Nebel, links blendet ein Scheinwerfer."
+        },
+        {
+          "bild": "felix-jaehn/ew-01894",
+          "alt": "Felix Jaehn hebt einen Arm, hinter ihm eine blaue Leinwand."
+        },
+        {
+          "bild": "felix-jaehn/ew-01924",
+          "alt": "Felix Jaehn am Pult in orangem Licht, rechts schiesst eine Flamme hoch."
+        },
+        {
+          "bild": "felix-jaehn/ew-01953",
+          "alt": "Felix Jaehn streckt einen Arm aus, hinter ihm eine rote Leinwand und Lichtstrahlen."
+        }
+      ]
+    },
+    {
+      "slug": "fantastical-kreuzlingen",
+      "titel": "Fantastical Kreuzlingen",
+      "jahr": "2026",
+      "datum": "7. August 2026",
+      "ort": "Kreuzlingen",
+      "kategorie": "Event- und Konzertfotografie",
+      "kurztext": "Rapper und DJs am Fantastical in Kreuzlingen, vom Nachmittag bis in die Nacht.",
+      "beschreibung": "Fotos vom Fantastical in Kreuzlingen am 7. August 2026: am Nachmittag das Gelände und die DJs, am Abend die Rapper auf der grossen Bühne. Von Evan Winter.",
+      "story": [
+        "Am Fantastical in Kreuzlingen habe ich am 7. August 2026 von etwa halb fünf bis nach elf Uhr fotografiert. Am Nachmittag waren vor allem das Gelände und die DJs dran, am Abend die Rapper auf der grossen Bühne und das Publikum davor."
+      ],
+      "todo": [
+        "Was ist das Fantastical genau, und wer ist aufgetreten? Namen der Künstler nur eintragen, wenn sie genannt werden dürfen.",
+        "Hast du dort auch gefilmt? Auf der alten Projektseite stand 'Foto & Video'."
+      ],
+      "titelbild": {
+        "bild": "fantastical-kreuzlingen/ew-09972",
+        "alt": "Rapper auf der grossen Bühne mit dem Schriftzug Groove Music, blaues Licht."
+      },
+      "vorschaubild": "fantastical-kreuzlingen/ew-01685",
+      "bilder": [
+        {
+          "bild": "fantastical-kreuzlingen/ew-00851",
+          "alt": "Hände an einem DJ-Controller, daneben ein Glas Bier."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-00872",
+          "alt": "Kettenkarussell auf dem Festgelände, vorne die Stütze des Riesenrads."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-09921",
+          "alt": "Gondeln eines Riesenrads vor blauem Himmel."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-09946",
+          "alt": "Espressomaschine an einem Stand, darüber gestapelte Pappbecher."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-00937",
+          "alt": "Hände an einem DJ-Pult, der Hintergrund ist unscharf."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01022",
+          "alt": "Drei Personen mit Badges posieren vor der Bühne."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01025",
+          "alt": "DJ mit Sonnenbrille und weissem Hemd am Pult."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01066",
+          "alt": "Rapper mit Kappe auf einer kleinen Bühne bei Tageslicht."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01138",
+          "alt": "DJ hinter dem Pult, im Hintergrund leuchtende Lichtkreuze."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01161",
+          "alt": "Publikum unter Zelten, durch die Traversen der Bühne fotografiert, Abendhimmel."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01182",
+          "alt": "DJ am Pult vor einem Banner mit der Aufschrift Groove Music."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01213",
+          "alt": "Eine Gruppe Freunde posiert im Publikum für die Kamera."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01221",
+          "alt": "Jugendliche stehen in einer Reihe nebeneinander und posieren."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01229",
+          "alt": "Jemand filmt die Bühne mit dem Handy."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01245",
+          "alt": "Rapper mit Mikrofon, rundherum orange Lichtkreise."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01246",
+          "alt": "Rapper mit Mikrofon in einem orangen Lichtwirbel, etwas weiter weg."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01300",
+          "alt": "Rapper mit Sonnenbrille auf der Bühne, davor erhobene Hände im Publikum."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01346",
+          "alt": "Jugendliche mit Getränken machen Handzeichen in die Kamera."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01462",
+          "alt": "Rapper in heller Kleidung zeigt von der Bühne ins Publikum."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01585",
+          "alt": "Eine Hand hält ein Handy hoch, grünes Bühnenlicht."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01609",
+          "alt": "Rapper im NBA-Shirt auf der Bühne vor dem Publikum."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01655",
+          "alt": "Rapper im NBA-Shirt streckt den Arm mit dem Mikrofon aus."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01664",
+          "alt": "Rapper mit Kappe, umgeben von roten und violetten Lichtkreisen."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01667",
+          "alt": "Rapper mit Mikrofon in einem violetten Lichtwirbel."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01685",
+          "alt": "Rapper auf der Bühne, goldene Lichtkreise um ihn herum, unten das Publikum."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-01707",
+          "alt": "Rapper hebt eine Hand, um ihn ein blauer Lichtwirbel."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-09978",
+          "alt": "Rapper von hinten auf der Bühne, die Scheinwerfer leuchten ihm entgegen."
+        },
+        {
+          "bild": "fantastical-kreuzlingen/ew-00143",
+          "alt": "Rapper auf der dunklen Bühne in blauem Licht, ein Arm ausgestreckt."
+        }
+      ]
+    },
+    {
+      "slug": "start-up-gottesdienst",
+      "titel": "Start-up Gottesdienst",
+      "jahr": "2026",
+      "datum": "1. und 29. März 2026",
+      "ort": "",
+      "kategorie": "Gottesdienst",
+      "kurztext": "Zwei Start-up Gottesdienste im März 2026.",
+      "beschreibung": "Fotos von zwei Start-up Gottesdiensten im März 2026, mit Band und Leuten vorne am Mikrofon. Von Evan Winter.",
+      "story": [
+        "Den Start-up Gottesdienst habe ich im März 2026 zweimal fotografiert, am 1. und am 29. März. Auf den Bildern sind die Band und die Leute, die vorne gesprochen haben."
+      ],
+      "todo": [
+        "In welcher Kirche bzw. in welchem Ort findet der Start-up Gottesdienst statt? Danach Feld 'ort' ausfüllen.",
+        "Auf der alten Startseite stand '2024-2026'. Die Fotos hier sind alle vom März 2026. Wenn du schon seit 2024 dabei bist, kannst du das im Story-Text ergänzen."
+      ],
+      "titelbild": {
+        "bild": "start-up-gottesdienst/ew-00802",
+        "alt": "Volle Kirche von hinten, vorne spielt die Band vor dem Kirchenfenster in blauem Licht."
+      },
+      "vorschaubild": "start-up-gottesdienst/ew-00771",
+      "bilder": [
+        {
+          "bild": "start-up-gottesdienst/ew-00121",
+          "alt": "Vier Personen stehen draussen auf dem Rasen und reden."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00125",
+          "alt": "Blick von der Empore in die Kirche: Bänke, vorne die Bühne in blauem Licht."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00133",
+          "alt": "Frau im gestreiften Pullover spricht mit Mikrofon vor einer blauen Wand."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00140",
+          "alt": "Junge Frau spricht mit Mikrofon auf der Bühne."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00147",
+          "alt": "Frau im gestreiften Pullover liest mit Mikrofon von einem Zettel ab."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00152",
+          "alt": "Zwei Frauen unterhalten sich in der Kirchenbank."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00163",
+          "alt": "Sängerin am Mikrofon in blauem Licht."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00180",
+          "alt": "Junger Mann singt am Keyboard."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00212",
+          "alt": "Bassist singt ins Mikrofon, warmes Licht von Glühbirnen."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00252",
+          "alt": "Frau im gestreiften Pullover mit Mikrofon und Zettel in der Hand."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00755",
+          "alt": "Sänger zwischen leuchtenden Glühbirnen, hinter ihm eine Keyboarderin."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00762",
+          "alt": "Sänger am Mikrofon, vorne unscharfe Glühbirnen."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00771",
+          "alt": "Sänger vor einem bunten Kirchenfenster in blauem Licht."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00794",
+          "alt": "Bassist zwischen Glühbirnen vor dem Kirchenfenster."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00815",
+          "alt": "Mann spricht mit Mikrofon und hebt eine Hand, hinter ihm das Kirchenfenster."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00819",
+          "alt": "Burger-Pattys auf einer Grillplatte, eine Hand im Handschuh wendet sie."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00840",
+          "alt": "Burger-Brötchen mit Sauce und Käse liegen zum Belegen bereit."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00853",
+          "alt": "Pattys auf der Grillplatte, einer wird mit dem Spachtel gewendet."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00874",
+          "alt": "Hände in schwarzen Handschuhen halten einen fertigen Burger."
+        }
+      ]
+    },
+    {
+      "slug": "seenachtsfest-konstanz",
+      "titel": "Seenachtsfest Konstanz",
+      "jahr": "2026",
+      "datum": "8. August 2026",
+      "ort": "Konstanz",
+      "kategorie": "Event- und Konzertfotografie",
+      "kurztext": "Ein Abend am Seenachtsfest: zuerst Bands und Leute am Ufer, am Schluss das Feuerwerk über dem See.",
+      "beschreibung": "Fotos vom Seenachtsfest Konstanz am 8. August 2026: am frühen Abend Bands und Leute am Ufer, später Drohnenshow und Feuerwerk über dem See. Von Evan Winter.",
+      "story": [
+        "Am Seenachtsfest in Konstanz war ich am 8. August 2026 von etwa sechs Uhr abends bis nach dem Feuerwerk unterwegs. Zuerst habe ich die Bands auf den Bühnen und die Leute am Ufer fotografiert, später die Drohnenshow und das Feuerwerk über dem See."
+      ],
+      "todo": [],
+      "titelbild": {
+        "bild": "seenachtsfest-konstanz-feuerwerk/ew-01067",
+        "alt": "Buntes Feuerwerk über dem See, unten steigt Rauch auf."
+      },
+      "vorschaubild": "seenachtsfest-konstanz-feuerwerk/ew-01067",
+      "bilder": [
+        {
+          "bild": "seenachtsfest-konstanz/ew-00300",
+          "alt": "Band mit Bläsern in weissen Hemden auf einer Holzbühne."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00302",
+          "alt": "Band in weissen Hemden und Hosen unter der Kuppel einer Holzbühne, vorne Zuschauer."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00307",
+          "alt": "Blick durch die Menge auf die Band unter der Kuppel, oben hängen Lampions."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00312",
+          "alt": "Viele Leute sitzen am Seeufer, einige stehen im Wasser."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00317",
+          "alt": "Leute an Stehtischen unter Bäumen, dahinter dunstiges Gegenlicht."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00326",
+          "alt": "Uferpromenade mit Platanen, davor Besucher am Wasser im Abendlicht."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00336",
+          "alt": "Dicht besetztes Seeufer, vorne steht ein kleines Mädchen am Wasser."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00350",
+          "alt": "Ein Tänzer macht einen Salto, rundherum schauen Leute zu."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00358",
+          "alt": "Vier Tänzer halten sich an den Händen, rundherum klatschen Zuschauer, hinten ein Riesenrad."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00365",
+          "alt": "Sänger mit Gitarre auf einer Bühne, davor Zuschauer."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00373",
+          "alt": "Sänger mit Akustikgitarre und Jeansshorts am Mikrofon, Bühne im Tageslicht."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00390",
+          "alt": "DJ mit Kopfhörern und Sonnenbrille am Pult, hinter ihm auf der Leinwand ein Astronaut."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00477",
+          "alt": "Sänger mit Gitarre auf der Bühne in blauem Licht und Nebel."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00481",
+          "alt": "Eine grosse Menschenmenge sitzt am Ufer, hinten eine Brücke im Abendlicht."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00487",
+          "alt": "Voll besetztes Deck eines weissen Schiffs, dahinter Leute an der Uferpromenade."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00496",
+          "alt": "Hafen Konstanz in der Dämmerung mit der Imperia-Statue und Booten."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00539",
+          "alt": "Nahaufnahme: Jemand streicht Schokoladencreme auf einen Crêpe."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00562",
+          "alt": "Leute tanzen unter weissen Sonnensegeln mit Lichterketten, eine Frau fotografiert mit dem Handy."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00567",
+          "alt": "Menschenmenge vor einer Bar mit Lichterketten."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00576",
+          "alt": "Bassist im Hemd mit Leopardenmuster spielt einen weissen Bass, blaues Bühnenlicht."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00581",
+          "alt": "Sänger mit Sonnenbrille und Mikrofon auf einer Bühne in blauem Licht."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00587",
+          "alt": "Sänger im türkisen Shirt mit Sonnenbrille, rechts ein Gitarrist, vorne Topfpflanzen und Sonnenblumen."
+        },
+        {
+          "bild": "seenachtsfest-konstanz/ew-00591",
+          "alt": "Sänger und Bläser mit Mützen auf einer Bühne in der Dämmerung."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00711",
+          "alt": "Beleuchtetes Ausflugsschiff auf dem See in der Dämmerung, vorne das dunkle Publikum am Ufer."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00725",
+          "alt": "Dicht gedrängtes Publikum am Ufer bei Nacht, im Hintergrund beleuchtete Häuser."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00733",
+          "alt": "Beleuchtetes Schiff auf dem See, durch eine Lücke zwischen zwei Köpfen fotografiert."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00780",
+          "alt": "Drei leuchtende Fischfiguren schweben am Nachthimmel über der Stadt."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00876",
+          "alt": "Jemand filmt die Drohnenshow mit dem Handy, am Himmel ein Fisch aus Lichtpunkten."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00886",
+          "alt": "Drohnen formen ein Flugzeug am Nachthimmel, vorne Köpfe von Zuschauern."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00905",
+          "alt": "Drohnen formen eine grüne Weltkugel über dem See."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00920",
+          "alt": "Drohnen zeichnen eine verschlungene Figur aus Lichtpunkten an den Himmel, unten die Lichter am anderen Ufer."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00924",
+          "alt": "Zwei Flaggen aus roten und weissen Drohnen am Nachthimmel über dem See."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00940",
+          "alt": "Eine Reihe leuchtender Drohnen über dem See, rechts ein Baumstamm."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-00968",
+          "alt": "Rotes Feuerwerk über dem See."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01071",
+          "alt": "Feuerwerk mit einer Reihe weisser und roter Fontänen, darüber goldene Bögen."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01095",
+          "alt": "Ein hochgehaltenes Handy filmt das Feuerwerk, darüber unscharfe orange und weisse Lichtkugeln."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01096",
+          "alt": "Weisses Feuerwerk mit Rauchwolke, unten zwei unscharfe Handys."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01101",
+          "alt": "Grosse Feuerwerkskugel in Rot und Violett, unten ein unscharfes Handy."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01105",
+          "alt": "Handy-Bildschirm mit Feuerwerk vor unscharfen Lichtpunkten."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01108",
+          "alt": "Zwei hochgehaltene Handys, auf einem Bildschirm das Feuerwerk, dahinter orange Lichtpunkte."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01112",
+          "alt": "Violettes Feuerwerk mit Rauch am schwarzen Himmel."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01138",
+          "alt": "Drei Feuerwerksfontänen über dem See in rosa Rauch, das Wasser spiegelt das Licht, vorne Köpfe."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01155",
+          "alt": "Goldene Feuerwerksblume, um sie herum ein Ring aus kleinen Funken."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01159",
+          "alt": "Drei Fontänen auf dem See in violettem Rauch, davor kleine Boote und das Publikum am Ufer."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01223",
+          "alt": "Umrisse von Zuschauern vor weissem Feuerwerk und blauem Rauch."
+        },
+        {
+          "bild": "seenachtsfest-konstanz-feuerwerk/ew-01295",
+          "alt": "Rote Feuerwerkskugeln und eine Flagge aus Drohnen, unten Handys im Publikum."
+        }
+      ]
+    },
+    {
+      "slug": "godi-kreuzlingen",
+      "titel": "Godi Kreuzlingen",
+      "jahr": "2026",
+      "datum": "16. August 2026",
+      "ort": "Kreuzlingen",
+      "kategorie": "Gottesdienst, Foto und Livestream",
+      "kurztext": "Godi in Kreuzlingen: erst draussen beim Ankommen, am Schluss Tanzen auf der Bühne.",
+      "beschreibung": "Fotos vom Godi in Kreuzlingen am 16. August 2026: draussen beim Ankommen, drinnen Band und Rednerin. Am Schluss haben einige auf der Bühne getanzt. Von Evan Winter.",
+      "story": [
+        "Am 16. August 2026 war ich beim Godi in Kreuzlingen und habe von etwa Viertel vor sechs bis acht Uhr fotografiert. Zuerst draussen beim Ankommen und beim Essen, dann die Band und die Rednerin. Am Schluss haben einige auf der Bühne getanzt."
+      ],
+      "todo": [
+        "Wer organisiert den Godi Kreuzlingen (Kirche, Gemeinde)? Hast du an diesem Abend auch den Livestream gemacht? Die Kategorie 'Foto und Livestream' stammt von der alten Startseite."
+      ],
+      "titelbild": {
+        "bild": "godi-kreuzlingen/ew-02095",
+        "alt": "Sängerin mit Mikrofon zwischen Musikern, vorne die Köpfe des Publikums."
+      },
+      "vorschaubild": "godi-kreuzlingen/ew-02095",
+      "bilder": [
+        {
+          "bild": "godi-kreuzlingen/ew-01770",
+          "alt": "Zwei Jugendliche begrüssen sich mit Handschlag vor einer Holzwand."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01794",
+          "alt": "Junge Frau vor dem Eingang, im Vordergrund fliegt ein Volleyball."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01795",
+          "alt": "Jugendliche am Eingangstisch, es wird etwas übergeben."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01796",
+          "alt": "Eine Gruppe steht draussen vor dem Gebäude und unterhält sich."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01801",
+          "alt": "Ein Stück Pizza wird mit einem Heber auf einen Teller gelegt."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01806",
+          "alt": "Sängerin mit Mikrofon in blauem Licht."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01818",
+          "alt": "Sänger mit Mikrofon, umgeben von einem orangen Lichtwirbel."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01830",
+          "alt": "Gitarrist mit gesenktem Kopf vor einer Wand mit Baum-Silhouetten."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01852",
+          "alt": "Jemand im Publikum schaut auf das Handy."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01855",
+          "alt": "Jugendliche stehen nah an der Bühne und singen mit."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01859",
+          "alt": "Keyboarderin singt am Keyboard."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01862",
+          "alt": "Band auf der Bühne in violettem Licht, vorne das Publikum."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01878",
+          "alt": "Sängerin mit geschlossenen Augen zwischen violetten Leuchtstäben."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01894",
+          "alt": "Sängerin hebt einen Arm, daneben ein Sänger und die Band in blauem Licht."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01899",
+          "alt": "Der Monitor einer Videokamera zeigt die Sängerin auf der Bühne."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01912",
+          "alt": "Sängerin hält eine Hand ans Ohr und singt."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01915",
+          "alt": "E-Gitarrist und Akustikgitarrist spielen nebeneinander."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01917",
+          "alt": "Sängerin mit Mikrofon, hinter ihr weitere Sängerinnen und Sänger."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01929",
+          "alt": "Zwei Sängerinnen und ein Sänger stehen nebeneinander am Bühnenrand."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01950",
+          "alt": "Liedtext auf der Leinwand, das Publikum hebt die Hände."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01980",
+          "alt": "Band auf der Bühne, oben auf der Leinwand der Liedtext."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-01981",
+          "alt": "Bassist in violettem Licht, vorne Köpfe des Publikums."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02003",
+          "alt": "Drei Personen auf der Bühne, eine spricht ins Mikrofon."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02018",
+          "alt": "Frau spricht mit Mikrofon auf der Bühne."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02032",
+          "alt": "Frau spricht am Stehpult, darüber eine Leinwand mit bunten Wellen."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02043",
+          "alt": "Frau am Stehpult mit Mikrofon, vorne unscharf die Technik."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02054",
+          "alt": "Saal mit Publikum, vorne die Rednerin am Stehpult."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02062",
+          "alt": "Fahne mit der Aufschrift Willkommen vor dem Gebäude."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02079",
+          "alt": "Frau spricht ins Mikrofon und hebt eine Hand."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02090",
+          "alt": "Sänger und Band hinter dem Publikum, oranges und blaues Licht."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02108",
+          "alt": "Keyboarderin singt, rosa Gegenlicht."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02146",
+          "alt": "Publikum von hinten, einige heben die Hände."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02172",
+          "alt": "Sängerin streckt einen Arm hoch, Licht kommt von hinten."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02178",
+          "alt": "Gitarrist mit Kappe vor der Wand mit Baum-Silhouetten."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02185",
+          "alt": "Sängerin mit ausgestrecktem Arm, hinter ihr ein Gitarrist."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02190",
+          "alt": "Kameramonitor zeigt die Band auf der Bühne."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02218",
+          "alt": "Sängerin und Musiker, umgeben von einem Lichtwirbel."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02260",
+          "alt": "Jugendliche klatschen und lachen auf der Bühne."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02284",
+          "alt": "Ein Junge reckt auf der Bühne beide Fäuste hoch."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02336",
+          "alt": "Drei Jugendliche singen auf der Bühne, einer mit Mikrofon."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02348",
+          "alt": "Eine Gruppe singt und tanzt auf der Bühne."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02358",
+          "alt": "Sängerinnen und Sänger auf der Bühne, einer zeigt nach oben."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02367",
+          "alt": "Sängerin mit erhobenem Arm, daneben eine lachende Sängerin."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02400",
+          "alt": "Eine Gruppe tanzt auf der Bühne, davor das Publikum."
+        },
+        {
+          "bild": "godi-kreuzlingen/ew-02432",
+          "alt": "Jugendliche stehen im Raum und unterhalten sich."
+        }
+      ]
+    },
+    {
+      "slug": "godi-amriswil",
+      "titel": "Godi Amriswil",
+      "jahr": "2026",
+      "datum": "23. August 2026",
+      "ort": "Amriswil",
+      "kategorie": "Gottesdienst, Foto und Livestream",
+      "kurztext": "Godi in Amriswil: draussen Abendsonne, drinnen fast nur blaues Licht.",
+      "beschreibung": "Fotos vom Godi in Amriswil am 23. August 2026: Jugendliche draussen in der Abendsonne, drinnen Band und Sängerinnen in blauem Bühnenlicht. Von Evan Winter.",
+      "story": [
+        "Beim Godi in Amriswil war ich schon mehrmals mit der Kamera dabei. Die Bilder hier sind vom 23. August 2026: Zuerst war ich draussen, wo die Leute in der Abendsonne standen, danach drinnen, wo die Bühne fast nur blau beleuchtet war. Auf den meisten Bildern sind die Sängerinnen und Sänger der Band."
+      ],
+      "todo": [
+        "Wer organisiert den Godi Amriswil? Hast du an diesem Abend auch den Livestream gemacht?",
+        "Seit wann bist du beim Godi Amriswil dabei? Wenn du das Jahr nennen willst, im Story-Text ergänzen."
+      ],
+      "titelbild": {
+        "bild": "godi-amriswil/ew-08920",
+        "alt": "Saal von hinten: Das Publikum steht, vorne die blau beleuchtete Bühne."
+      },
+      "vorschaubild": "godi-amriswil/ew-08291",
+      "bilder": [
+        {
+          "bild": "godi-amriswil/ew-08072",
+          "alt": "Ein Mädchen sitzt auf einer Mauer, unten stehen Jugendliche in der Abendsonne."
+        },
+        {
+          "bild": "godi-amriswil/ew-08089",
+          "alt": "Jugendliche unterhalten sich draussen vor dem Gebäude."
+        },
+        {
+          "bild": "godi-amriswil/ew-08101",
+          "alt": "Eine Gruppe Jugendlicher steht draussen vor einer grauen Wand."
+        },
+        {
+          "bild": "godi-amriswil/ew-08122",
+          "alt": "Sängerin mit Mikrofon in blauem Nebel, ein Arm ausgestreckt."
+        },
+        {
+          "bild": "godi-amriswil/ew-08137",
+          "alt": "Sängerin auf der Bühne, vorne Köpfe des Publikums im Gegenlicht."
+        },
+        {
+          "bild": "godi-amriswil/ew-08163",
+          "alt": "Junger Gitarrist mit Akustikgitarre in blauem Licht."
+        },
+        {
+          "bild": "godi-amriswil/ew-08178",
+          "alt": "Sängerin in einem orangen Lichtring."
+        },
+        {
+          "bild": "godi-amriswil/ew-08267",
+          "alt": "Zwei Personen auf der Bühne, eine mit Gitarre, dahinter die Leinwand."
+        },
+        {
+          "bild": "godi-amriswil/ew-08281",
+          "alt": "Die ganze Bühne mit Band in blauem Licht, vorne das dunkle Publikum."
+        },
+        {
+          "bild": "godi-amriswil/ew-08291",
+          "alt": "Sängerin im Profil mit Mikrofon, blaues Licht."
+        },
+        {
+          "bild": "godi-amriswil/ew-08314",
+          "alt": "Sängerin in blauen Lichtkreisen, hinten ein Gitarrist."
+        },
+        {
+          "bild": "godi-amriswil/ew-08316",
+          "alt": "Sängerin in einem blau-orangen Lichtwirbel."
+        },
+        {
+          "bild": "godi-amriswil/ew-08320",
+          "alt": "Sängerin in schwarzer Weste und weisser Hose, rundherum Ringe aus blauem Licht."
+        },
+        {
+          "bild": "godi-amriswil/ew-08336",
+          "alt": "Sängerin in schwarzer Weste und weisser Hose am Mikrofon, hinter ihr die Band in blauem Licht."
+        },
+        {
+          "bild": "godi-amriswil/ew-08427",
+          "alt": "Ein Mann in dunklem Polohemd und beiger Hose steht lachend neben dem Holzpult, hinten das Schlagzeug in blauem Licht."
+        },
+        {
+          "bild": "godi-amriswil/ew-08430",
+          "alt": "Junger Mann mit Brille und weissem T-Shirt hält ein Mikrofon, neben ihm ein Mann im dunklen Polohemd."
+        },
+        {
+          "bild": "godi-amriswil/ew-08438",
+          "alt": "Ein Mann im dunklen Polohemd spricht am Holzpult mit Laptop, hinter ihm das Schlagzeug."
+        },
+        {
+          "bild": "godi-amriswil/ew-08453",
+          "alt": "Der Redner am Holzpult hält eine Wasserflasche mit beiden Händen, blaues Bühnenlicht."
+        },
+        {
+          "bild": "godi-amriswil/ew-08461",
+          "alt": "Fünf Leute stehen auf der blau beleuchteten Bühne, die Leinwand hinter ihnen zeigt sie gross."
+        },
+        {
+          "bild": "godi-amriswil/ew-08540",
+          "alt": "Ein Junge lässt sich von einer Leiter nach hinten in die Arme von zwei anderen fallen, ein Mann hält die Leiter."
+        },
+        {
+          "bild": "godi-amriswil/ew-08561",
+          "alt": "Mann am Holzpult, hinter ihm ein Gitarrist, auf der Leinwand ein Zitat von Wayne Grudem über den Glauben."
+        },
+        {
+          "bild": "godi-amriswil/ew-08565",
+          "alt": "Sängerin im weissen T-Shirt kniet vorne auf der Bühne, hinter ihr Keyboard und Gitarre."
+        },
+        {
+          "bild": "godi-amriswil/ew-08566",
+          "alt": "Sängerin im weissen T-Shirt hält das Mikrofon mit beiden Händen und hat die Augen geschlossen."
+        },
+        {
+          "bild": "godi-amriswil/ew-08594",
+          "alt": "Ein Mädchen steht vor der Bühne und schaut der Band zu, oben singt die Sängerin in schwarzer Weste."
+        },
+        {
+          "bild": "godi-amriswil/ew-08602",
+          "alt": "Sängerin im weissen T-Shirt kniet auf dem Bühnenboden und singt, hinter ihr ein Geräteturm mit bunten Lämpchen."
+        },
+        {
+          "bild": "godi-amriswil/ew-08615",
+          "alt": "Sängerin in schwarzer Weste singt mit einer Hand auf der Brust, hinter ihr drei Musiker."
+        },
+        {
+          "bild": "godi-amriswil/ew-08626",
+          "alt": "Junger Mann im weissen T-Shirt spielt Akustikgitarre, um ihn blauer Nebel."
+        },
+        {
+          "bild": "godi-amriswil/ew-08656",
+          "alt": "Sängerin im weissen T-Shirt singt mit geschlossenen Augen, dahinter der Schlagzeuger."
+        },
+        {
+          "bild": "godi-amriswil/ew-08662",
+          "alt": "Sängerin vor dem Schlagzeug in blauem Nebel, vorne die Köpfe des Publikums."
+        },
+        {
+          "bild": "godi-amriswil/ew-08680",
+          "alt": "Blonder Gitarrist im weissen Hemd spielt E-Gitarre und schaut nach unten, dahinter ein schwarzer Vorhang."
+        },
+        {
+          "bild": "godi-amriswil/ew-08708",
+          "alt": "Sängerin in schwarzer Weste und weisser Hose allein auf der Bühne, rechts blauer Nebel."
+        },
+        {
+          "bild": "godi-amriswil/ew-08745",
+          "alt": "Jemand im Publikum streckt einen Arm hoch, daneben gelbe Stühle, blaues Licht."
+        },
+        {
+          "bild": "godi-amriswil/ew-08761",
+          "alt": "Ein paar Jugendliche stehen direkt vor der Bühne, oben die Sängerin in weisser Hose."
+        },
+        {
+          "bild": "godi-amriswil/ew-08766",
+          "alt": "Im Publikum breitet jemand beide Arme aus, hinten auf der Bühne singt die Sängerin."
+        },
+        {
+          "bild": "godi-amriswil/ew-08767",
+          "alt": "Sängerin unter einem Scheinwerferkegel im Nebel, vorne Umrisse von Leuten mit erhobenen Händen."
+        },
+        {
+          "bild": "godi-amriswil/ew-08782",
+          "alt": "Sängerin in weisser Hose streckt einen Arm aus, vorne zwei dunkle Köpfe, dahinter blauer Nebel."
+        },
+        {
+          "bild": "godi-amriswil/ew-08831",
+          "alt": "Sängerin im weissen T-Shirt in der Mitte eines violetten Lichtstrudels."
+        },
+        {
+          "bild": "godi-amriswil/ew-08840",
+          "alt": "Sängerin im weissen T-Shirt breitet beim Singen einen Arm aus, rundherum helle Lichtringe."
+        },
+        {
+          "bild": "godi-amriswil/ew-08852",
+          "alt": "Sängerin im weissen T-Shirt lacht beim Singen, um sie violette Lichtkreise."
+        },
+        {
+          "bild": "godi-amriswil/ew-08957",
+          "alt": "Nahaufnahme: Jemand siebt Puderzucker über eine Waffel mit Schokoladensauce."
+        }
+      ]
+    }
+  ]
+}

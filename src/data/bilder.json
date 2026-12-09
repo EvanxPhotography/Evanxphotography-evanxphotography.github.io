@@ -1,0 +1,3463 @@
+{
+ "fantastical-kreuzlingen/ew-00143": {
+  "breite": 4349,
+  "hoehe": 6524,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 1000",
+   "brennweite": "24 mm",
+   "uhrzeit": "23:13"
+  }
+ },
+ "fantastical-kreuzlingen/ew-00851": {
+  "breite": 3673,
+  "hoehe": 5509,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/500 s",
+   "iso": "ISO 250",
+   "brennweite": "70 mm",
+   "uhrzeit": "16:36"
+  }
+ },
+ "fantastical-kreuzlingen/ew-00872": {
+  "breite": 2667,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#d8d8d8",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/1250 s",
+   "iso": "ISO 100",
+   "brennweite": "99 mm",
+   "uhrzeit": "16:45"
+  }
+ },
+ "fantastical-kreuzlingen/ew-00937": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#180808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 100",
+   "brennweite": "162 mm",
+   "uhrzeit": "18:19"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01022": {
+  "breite": 6000,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 200",
+   "brennweite": "70 mm",
+   "uhrzeit": "18:56"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01025": {
+  "breite": 3359,
+  "hoehe": 5038,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 400",
+   "brennweite": "164 mm",
+   "uhrzeit": "19:07"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01066": {
+  "breite": 3113,
+  "hoehe": 4670,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 400",
+   "brennweite": "73 mm",
+   "uhrzeit": "19:12"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01138": {
+  "breite": 3861,
+  "hoehe": 5792,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 1600",
+   "brennweite": "192 mm",
+   "uhrzeit": "19:41"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01161": {
+  "breite": 6000,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 640",
+   "brennweite": "121 mm",
+   "uhrzeit": "19:46"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01182": {
+  "breite": 3316,
+  "hoehe": 4974,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 100",
+   "brennweite": "50 mm",
+   "uhrzeit": "19:56"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01213": {
+  "breite": 5828,
+  "hoehe": 3885,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 10000",
+   "brennweite": "70 mm",
+   "uhrzeit": "20:09"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01221": {
+  "breite": 5809,
+  "hoehe": 3873,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/4.5",
+   "zeit": "1/200 s",
+   "iso": "ISO 12800",
+   "brennweite": "70 mm",
+   "uhrzeit": "20:11"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01229": {
+  "breite": 2667,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#282848",
+  "belichtung": {
+   "blende": "f/4.5",
+   "zeit": "1/200 s",
+   "iso": "ISO 12800",
+   "brennweite": "144 mm",
+   "uhrzeit": "20:13"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01245": {
+  "breite": 3536,
+  "hoehe": 5304,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#983838",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 1250",
+   "brennweite": "50 mm",
+   "uhrzeit": "20:19"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01246": {
+  "breite": 3750,
+  "hoehe": 5625,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#482828",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 1600",
+   "brennweite": "50 mm",
+   "uhrzeit": "20:19"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01300": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 1600",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:28"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01346": {
+  "breite": 6000,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/125 s",
+   "iso": "ISO 12800",
+   "brennweite": "70 mm",
+   "uhrzeit": "20:50"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01462": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/3.2",
+   "zeit": "1/800 s",
+   "iso": "ISO 5000",
+   "brennweite": "70 mm",
+   "uhrzeit": "21:27"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01585": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 12800",
+   "brennweite": "200 mm",
+   "uhrzeit": "21:59"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01609": {
+  "breite": 3791,
+  "hoehe": 5687,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 4000",
+   "brennweite": "70 mm",
+   "uhrzeit": "22:08"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01655": {
+  "breite": 3911,
+  "hoehe": 5867,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 3200",
+   "brennweite": "112 mm",
+   "uhrzeit": "22:17"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01664": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080828",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 5000",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:19"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01667": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080858",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 8000",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:19"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01685": {
+  "breite": 3429,
+  "hoehe": 5143,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 10000",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:21"
+  }
+ },
+ "fantastical-kreuzlingen/ew-01707": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 5000",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:23"
+  }
+ },
+ "fantastical-kreuzlingen/ew-09921": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#98c8d8",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/1000 s",
+   "iso": "ISO 100",
+   "brennweite": "79 mm",
+   "uhrzeit": "16:58"
+  }
+ },
+ "fantastical-kreuzlingen/ew-09946": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/1000 s",
+   "iso": "ISO 160",
+   "brennweite": "95 mm",
+   "uhrzeit": "17:09"
+  }
+ },
+ "fantastical-kreuzlingen/ew-09972": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 1000",
+   "brennweite": "24 mm",
+   "uhrzeit": "22:23"
+  }
+ },
+ "fantastical-kreuzlingen/ew-09978": {
+  "breite": 4041,
+  "hoehe": 6061,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081818",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 320",
+   "brennweite": "24 mm",
+   "uhrzeit": "22:24"
+  }
+ },
+ "felix-jaehn/ew-01548": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#f8e8e8",
+  "belichtung": {
+   "blende": "f/4.5",
+   "zeit": "1/250 s",
+   "iso": "ISO 200",
+   "brennweite": "200 mm",
+   "uhrzeit": "23:38"
+  }
+ },
+ "felix-jaehn/ew-01562": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#d858a8",
+  "belichtung": {
+   "blende": "f/4.5",
+   "zeit": "1/250 s",
+   "iso": "ISO 2000",
+   "brennweite": "200 mm",
+   "uhrzeit": "23:39"
+  }
+ },
+ "felix-jaehn/ew-01596": {
+  "breite": 6736,
+  "hoehe": 4491,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4.5",
+   "zeit": "1/250 s",
+   "iso": "ISO 4000",
+   "brennweite": "200 mm",
+   "uhrzeit": "23:39"
+  }
+ },
+ "felix-jaehn/ew-01615": {
+  "breite": 5674,
+  "hoehe": 3783,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081818",
+  "belichtung": {
+   "blende": "f/4.5",
+   "zeit": "1/250 s",
+   "iso": "ISO 6400",
+   "brennweite": "24 mm",
+   "uhrzeit": "23:41"
+  }
+ },
+ "felix-jaehn/ew-01642": {
+  "breite": 6358,
+  "hoehe": 4239,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 250",
+   "brennweite": "158 mm",
+   "uhrzeit": "23:42"
+  }
+ },
+ "felix-jaehn/ew-01643": {
+  "breite": 6568,
+  "hoehe": 4379,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 500",
+   "brennweite": "70 mm",
+   "uhrzeit": "23:42"
+  }
+ },
+ "felix-jaehn/ew-01646": {
+  "breite": 6743,
+  "hoehe": 4495,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 500",
+   "brennweite": "70 mm",
+   "uhrzeit": "23:42"
+  }
+ },
+ "felix-jaehn/ew-01649": {
+  "breite": 6345,
+  "hoehe": 4230,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 640",
+   "brennweite": "70 mm",
+   "uhrzeit": "23:43"
+  }
+ },
+ "felix-jaehn/ew-01651": {
+  "breite": 6345,
+  "hoehe": 4230,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#180808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 500",
+   "brennweite": "135 mm",
+   "uhrzeit": "23:43"
+  }
+ },
+ "felix-jaehn/ew-01668": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 640",
+   "brennweite": "180 mm",
+   "uhrzeit": "23:45"
+  }
+ },
+ "felix-jaehn/ew-01676": {
+  "breite": 4234,
+  "hoehe": 6351,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#180808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 640",
+   "brennweite": "72 mm",
+   "uhrzeit": "23:47"
+  }
+ },
+ "felix-jaehn/ew-01694": {
+  "breite": 3115,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#180808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 1250",
+   "brennweite": "24 mm",
+   "uhrzeit": "23:47"
+  }
+ },
+ "felix-jaehn/ew-01695": {
+  "breite": 6462,
+  "hoehe": 4308,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#180808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 640",
+   "brennweite": "105 mm",
+   "uhrzeit": "23:48"
+  }
+ },
+ "felix-jaehn/ew-01773": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 10000",
+   "brennweite": "105 mm",
+   "uhrzeit": "23:51"
+  }
+ },
+ "felix-jaehn/ew-01821": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 12800",
+   "brennweite": "152 mm",
+   "uhrzeit": "23:53"
+  }
+ },
+ "felix-jaehn/ew-01850": {
+  "breite": 4244,
+  "hoehe": 2829,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 1600",
+   "brennweite": "200 mm",
+   "uhrzeit": "23:55"
+  }
+ },
+ "felix-jaehn/ew-01851": {
+  "breite": 6455,
+  "hoehe": 4303,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 2500",
+   "brennweite": "193 mm",
+   "uhrzeit": "23:55"
+  }
+ },
+ "felix-jaehn/ew-01894": {
+  "breite": 4507,
+  "hoehe": 3005,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 2000",
+   "brennweite": "189 mm",
+   "uhrzeit": "23:56"
+  }
+ },
+ "felix-jaehn/ew-01924": {
+  "breite": 4608,
+  "hoehe": 3072,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#280808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 1600",
+   "brennweite": "200 mm",
+   "uhrzeit": "23:57"
+  }
+ },
+ "felix-jaehn/ew-01953": {
+  "breite": 4337,
+  "hoehe": 2891,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/3.2",
+   "zeit": "1/400 s",
+   "iso": "ISO 250",
+   "brennweite": "200 mm",
+   "uhrzeit": "00:00"
+  }
+ },
+ "godi-amriswil/ew-08072": {
+  "breite": 3746,
+  "hoehe": 5619,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#686868",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/500 s",
+   "iso": "ISO 100",
+   "brennweite": "137 mm",
+   "uhrzeit": "18:41"
+  }
+ },
+ "godi-amriswil/ew-08089": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 160",
+   "brennweite": "179 mm",
+   "uhrzeit": "18:50"
+  }
+ },
+ "godi-amriswil/ew-08101": {
+  "breite": 4229,
+  "hoehe": 6344,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#888888",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 160",
+   "brennweite": "200 mm",
+   "uhrzeit": "18:56"
+  }
+ },
+ "godi-amriswil/ew-08122": {
+  "breite": 4119,
+  "hoehe": 6178,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 2500",
+   "brennweite": "200 mm",
+   "uhrzeit": "19:01"
+  }
+ },
+ "godi-amriswil/ew-08137": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 6400",
+   "brennweite": "163 mm",
+   "uhrzeit": "19:02"
+  }
+ },
+ "godi-amriswil/ew-08163": {
+  "breite": 4372,
+  "hoehe": 6558,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 1250",
+   "brennweite": "200 mm",
+   "uhrzeit": "19:03"
+  }
+ },
+ "godi-amriswil/ew-08178": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/200 s",
+   "iso": "ISO 8000",
+   "brennweite": "83 mm",
+   "uhrzeit": "19:04"
+  }
+ },
+ "godi-amriswil/ew-08267": {
+  "breite": 3817,
+  "hoehe": 5725,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/100 s",
+   "iso": "ISO 800",
+   "brennweite": "84 mm",
+   "uhrzeit": "19:15"
+  }
+ },
+ "godi-amriswil/ew-08281": {
+  "breite": 3854,
+  "hoehe": 5781,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/100 s",
+   "iso": "ISO 800",
+   "brennweite": "70 mm",
+   "uhrzeit": "19:16"
+  }
+ },
+ "godi-amriswil/ew-08291": {
+  "breite": 4496,
+  "hoehe": 6744,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/100 s",
+   "iso": "ISO 1250",
+   "brennweite": "200 mm",
+   "uhrzeit": "19:18"
+  }
+ },
+ "godi-amriswil/ew-08314": {
+  "breite": 4393,
+  "hoehe": 6590,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081868",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/100 s",
+   "iso": "ISO 3200",
+   "brennweite": "80 mm",
+   "uhrzeit": "19:19"
+  }
+ },
+ "godi-amriswil/ew-08316": {
+  "breite": 3909,
+  "hoehe": 5864,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081868",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/100 s",
+   "iso": "ISO 2000",
+   "brennweite": "37 mm",
+   "uhrzeit": "19:19"
+  }
+ },
+ "godi-amriswil/ew-08320": {
+  "breite": 3909,
+  "hoehe": 5864,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081848",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/100 s",
+   "iso": "ISO 1000",
+   "brennweite": "37 mm",
+   "uhrzeit": "19:19"
+  }
+ },
+ "godi-amriswil/ew-08336": {
+  "breite": 3909,
+  "hoehe": 5864,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080828",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 3200",
+   "brennweite": "37 mm",
+   "uhrzeit": "19:19"
+  }
+ },
+ "godi-amriswil/ew-08427": {
+  "breite": 4565,
+  "hoehe": 6847,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 5000",
+   "brennweite": "122 mm",
+   "uhrzeit": "19:29"
+  }
+ },
+ "godi-amriswil/ew-08430": {
+  "breite": 4294,
+  "hoehe": 6441,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 2000",
+   "brennweite": "173 mm",
+   "uhrzeit": "19:30"
+  }
+ },
+ "godi-amriswil/ew-08438": {
+  "breite": 4565,
+  "hoehe": 6847,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 8000",
+   "brennweite": "107 mm",
+   "uhrzeit": "19:32"
+  }
+ },
+ "godi-amriswil/ew-08453": {
+  "breite": 4565,
+  "hoehe": 6847,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 6400",
+   "brennweite": "113 mm",
+   "uhrzeit": "19:37"
+  }
+ },
+ "godi-amriswil/ew-08461": {
+  "breite": 4549,
+  "hoehe": 6823,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 1250",
+   "brennweite": "70 mm",
+   "uhrzeit": "19:48"
+  }
+ },
+ "godi-amriswil/ew-08540": {
+  "breite": 4043,
+  "hoehe": 6064,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 2500",
+   "brennweite": "70 mm",
+   "uhrzeit": "19:56"
+  }
+ },
+ "godi-amriswil/ew-08561": {
+  "breite": 4534,
+  "hoehe": 6801,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 1600",
+   "brennweite": "144 mm",
+   "uhrzeit": "19:57"
+  }
+ },
+ "godi-amriswil/ew-08565": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:04"
+  }
+ },
+ "godi-amriswil/ew-08566": {
+  "breite": 2907,
+  "hoehe": 4361,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:05"
+  }
+ },
+ "godi-amriswil/ew-08594": {
+  "breite": 3072,
+  "hoehe": 4608,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "70 mm",
+   "uhrzeit": "20:06"
+  }
+ },
+ "godi-amriswil/ew-08602": {
+  "breite": 2798,
+  "hoehe": 4197,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 5000",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:07"
+  }
+ },
+ "godi-amriswil/ew-08615": {
+  "breite": 2907,
+  "hoehe": 4361,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 8000",
+   "brennweite": "113 mm",
+   "uhrzeit": "20:07"
+  }
+ },
+ "godi-amriswil/ew-08626": {
+  "breite": 3354,
+  "hoehe": 5031,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 6400",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:08"
+  }
+ },
+ "godi-amriswil/ew-08656": {
+  "breite": 4255,
+  "hoehe": 6383,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 10000",
+   "brennweite": "70 mm",
+   "uhrzeit": "20:11"
+  }
+ },
+ "godi-amriswil/ew-08662": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 3200",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:13"
+  }
+ },
+ "godi-amriswil/ew-08680": {
+  "breite": 4514,
+  "hoehe": 6771,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:14"
+  }
+ },
+ "godi-amriswil/ew-08708": {
+  "breite": 4439,
+  "hoehe": 6659,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 10000",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:18"
+  }
+ },
+ "godi-amriswil/ew-08745": {
+  "breite": 4207,
+  "hoehe": 6310,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "115 mm",
+   "uhrzeit": "20:20"
+  }
+ },
+ "godi-amriswil/ew-08761": {
+  "breite": 4457,
+  "hoehe": 6686,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 10000",
+   "brennweite": "152 mm",
+   "uhrzeit": "20:22"
+  }
+ },
+ "godi-amriswil/ew-08766": {
+  "breite": 4207,
+  "hoehe": 6310,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "92 mm",
+   "uhrzeit": "20:25"
+  }
+ },
+ "godi-amriswil/ew-08767": {
+  "breite": 4464,
+  "hoehe": 6696,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 8000",
+   "brennweite": "127 mm",
+   "uhrzeit": "20:25"
+  }
+ },
+ "godi-amriswil/ew-08782": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:26"
+  }
+ },
+ "godi-amriswil/ew-08831": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080838",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/320 s",
+   "iso": "ISO 8000",
+   "brennweite": "24 mm",
+   "uhrzeit": "20:39"
+  }
+ },
+ "godi-amriswil/ew-08840": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081848",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "42 mm",
+   "uhrzeit": "20:39"
+  }
+ },
+ "godi-amriswil/ew-08852": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081878",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "42 mm",
+   "uhrzeit": "20:39"
+  }
+ },
+ "godi-amriswil/ew-08920": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/320 s",
+   "iso": "ISO 12800",
+   "brennweite": "24 mm",
+   "uhrzeit": "20:41"
+  }
+ },
+ "godi-amriswil/ew-08957": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 10000",
+   "brennweite": "140 mm",
+   "uhrzeit": "20:44"
+  }
+ },
+ "godi-kreuzlingen/ew-01770": {
+  "breite": 4144,
+  "hoehe": 2763,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 500",
+   "brennweite": "127 mm",
+   "uhrzeit": "17:44"
+  }
+ },
+ "godi-kreuzlingen/ew-01794": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 320",
+   "brennweite": "50 mm",
+   "uhrzeit": "17:47"
+  }
+ },
+ "godi-kreuzlingen/ew-01795": {
+  "breite": 2667,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 250",
+   "brennweite": "50 mm",
+   "uhrzeit": "17:48"
+  }
+ },
+ "godi-kreuzlingen/ew-01796": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 320",
+   "brennweite": "70 mm",
+   "uhrzeit": "17:49"
+  }
+ },
+ "godi-kreuzlingen/ew-01801": {
+  "breite": 3707,
+  "hoehe": 5561,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#383838",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 160",
+   "brennweite": "109 mm",
+   "uhrzeit": "17:52"
+  }
+ },
+ "godi-kreuzlingen/ew-01806": {
+  "breite": 3714,
+  "hoehe": 5571,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181828",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/320 s",
+   "iso": "ISO 1600",
+   "brennweite": "200 mm",
+   "uhrzeit": "18:01"
+  }
+ },
+ "godi-kreuzlingen/ew-01818": {
+  "breite": 3829,
+  "hoehe": 5743,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#783828",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 4000",
+   "brennweite": "50 mm",
+   "uhrzeit": "18:02"
+  }
+ },
+ "godi-kreuzlingen/ew-01830": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081838",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 800",
+   "brennweite": "140 mm",
+   "uhrzeit": "18:05"
+  }
+ },
+ "godi-kreuzlingen/ew-01852": {
+  "breite": 3401,
+  "hoehe": 5102,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 12800",
+   "brennweite": "200 mm",
+   "uhrzeit": "18:11"
+  }
+ },
+ "godi-kreuzlingen/ew-01855": {
+  "breite": 3363,
+  "hoehe": 5044,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 1600",
+   "brennweite": "131 mm",
+   "uhrzeit": "18:14"
+  }
+ },
+ "godi-kreuzlingen/ew-01859": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 4000",
+   "brennweite": "200 mm",
+   "uhrzeit": "18:14"
+  }
+ },
+ "godi-kreuzlingen/ew-01862": {
+  "breite": 5938,
+  "hoehe": 3959,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 1000",
+   "brennweite": "50 mm",
+   "uhrzeit": "18:15"
+  }
+ },
+ "godi-kreuzlingen/ew-01878": {
+  "breite": 2491,
+  "hoehe": 3737,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 2000",
+   "brennweite": "191 mm",
+   "uhrzeit": "18:16"
+  }
+ },
+ "godi-kreuzlingen/ew-01894": {
+  "breite": 3936,
+  "hoehe": 2624,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 2000",
+   "brennweite": "70 mm",
+   "uhrzeit": "18:20"
+  }
+ },
+ "godi-kreuzlingen/ew-01899": {
+  "breite": 2624,
+  "hoehe": 3936,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 4000",
+   "brennweite": "124 mm",
+   "uhrzeit": "18:20"
+  }
+ },
+ "godi-kreuzlingen/ew-01912": {
+  "breite": 2443,
+  "hoehe": 3664,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/160 s",
+   "iso": "ISO 1000",
+   "brennweite": "171 mm",
+   "uhrzeit": "18:21"
+  }
+ },
+ "godi-kreuzlingen/ew-01915": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181828",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/160 s",
+   "iso": "ISO 1000",
+   "brennweite": "50 mm",
+   "uhrzeit": "18:23"
+  }
+ },
+ "godi-kreuzlingen/ew-01917": {
+  "breite": 3825,
+  "hoehe": 5738,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/160 s",
+   "iso": "ISO 1000",
+   "brennweite": "50 mm",
+   "uhrzeit": "18:23"
+  }
+ },
+ "godi-kreuzlingen/ew-01929": {
+  "breite": 3825,
+  "hoehe": 5738,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/160 s",
+   "iso": "ISO 2000",
+   "brennweite": "108 mm",
+   "uhrzeit": "18:24"
+  }
+ },
+ "godi-kreuzlingen/ew-01950": {
+  "breite": 3825,
+  "hoehe": 5738,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/160 s",
+   "iso": "ISO 1000",
+   "brennweite": "50 mm",
+   "uhrzeit": "18:27"
+  }
+ },
+ "godi-kreuzlingen/ew-01980": {
+  "breite": 3745,
+  "hoehe": 5618,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/160 s",
+   "iso": "ISO 1600",
+   "brennweite": "70 mm",
+   "uhrzeit": "18:32"
+  }
+ },
+ "godi-kreuzlingen/ew-01981": {
+  "breite": 5262,
+  "hoehe": 3508,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/160 s",
+   "iso": "ISO 2000",
+   "brennweite": "133 mm",
+   "uhrzeit": "18:32"
+  }
+ },
+ "godi-kreuzlingen/ew-02003": {
+  "breite": 3869,
+  "hoehe": 5803,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 2000",
+   "brennweite": "90 mm",
+   "uhrzeit": "18:37"
+  }
+ },
+ "godi-kreuzlingen/ew-02018": {
+  "breite": 3649,
+  "hoehe": 5473,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 4000",
+   "brennweite": "135 mm",
+   "uhrzeit": "18:42"
+  }
+ },
+ "godi-kreuzlingen/ew-02032": {
+  "breite": 3093,
+  "hoehe": 4640,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 640",
+   "brennweite": "50 mm",
+   "uhrzeit": "18:52"
+  }
+ },
+ "godi-kreuzlingen/ew-02043": {
+  "breite": 5959,
+  "hoehe": 3973,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 2000",
+   "brennweite": "70 mm",
+   "uhrzeit": "19:02"
+  }
+ },
+ "godi-kreuzlingen/ew-02054": {
+  "breite": 5654,
+  "hoehe": 3769,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 1000",
+   "brennweite": "50 mm",
+   "uhrzeit": "19:04"
+  }
+ },
+ "godi-kreuzlingen/ew-02062": {
+  "breite": 3527,
+  "hoehe": 5291,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 800",
+   "brennweite": "112 mm",
+   "uhrzeit": "19:16"
+  }
+ },
+ "godi-kreuzlingen/ew-02079": {
+  "breite": 2624,
+  "hoehe": 3936,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/3.2",
+   "zeit": "1/200 s",
+   "iso": "ISO 2000",
+   "brennweite": "187 mm",
+   "uhrzeit": "19:20"
+  }
+ },
+ "godi-kreuzlingen/ew-02090": {
+  "breite": 5600,
+  "hoehe": 3733,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/3.2",
+   "zeit": "1/200 s",
+   "iso": "ISO 4000",
+   "brennweite": "117 mm",
+   "uhrzeit": "19:27"
+  }
+ },
+ "godi-kreuzlingen/ew-02095": {
+  "breite": 6000,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/3.2",
+   "zeit": "1/200 s",
+   "iso": "ISO 4000",
+   "brennweite": "171 mm",
+   "uhrzeit": "19:28"
+  }
+ },
+ "godi-kreuzlingen/ew-02108": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/3.2",
+   "zeit": "1/200 s",
+   "iso": "ISO 3200",
+   "brennweite": "160 mm",
+   "uhrzeit": "19:28"
+  }
+ },
+ "godi-kreuzlingen/ew-02146": {
+  "breite": 6000,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 5000",
+   "brennweite": "70 mm",
+   "uhrzeit": "19:29"
+  }
+ },
+ "godi-kreuzlingen/ew-02172": {
+  "breite": 3578,
+  "hoehe": 5367,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 2000",
+   "brennweite": "112 mm",
+   "uhrzeit": "19:30"
+  }
+ },
+ "godi-kreuzlingen/ew-02178": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 2500",
+   "brennweite": "165 mm",
+   "uhrzeit": "19:30"
+  }
+ },
+ "godi-kreuzlingen/ew-02185": {
+  "breite": 3879,
+  "hoehe": 5819,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/200 s",
+   "iso": "ISO 1600",
+   "brennweite": "98 mm",
+   "uhrzeit": "19:30"
+  }
+ },
+ "godi-kreuzlingen/ew-02190": {
+  "breite": 3936,
+  "hoehe": 2624,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 4000",
+   "brennweite": "126 mm",
+   "uhrzeit": "19:33"
+  }
+ },
+ "godi-kreuzlingen/ew-02218": {
+  "breite": 2511,
+  "hoehe": 3767,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#784838",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 5000",
+   "brennweite": "50 mm",
+   "uhrzeit": "19:35"
+  }
+ },
+ "godi-kreuzlingen/ew-02260": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 1600",
+   "brennweite": "50 mm",
+   "uhrzeit": "19:50"
+  }
+ },
+ "godi-kreuzlingen/ew-02284": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 2000",
+   "brennweite": "50 mm",
+   "uhrzeit": "19:51"
+  }
+ },
+ "godi-kreuzlingen/ew-02336": {
+  "breite": 3936,
+  "hoehe": 2624,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 1600",
+   "brennweite": "87 mm",
+   "uhrzeit": "19:52"
+  }
+ },
+ "godi-kreuzlingen/ew-02348": {
+  "breite": 6000,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 2500",
+   "brennweite": "88 mm",
+   "uhrzeit": "19:53"
+  }
+ },
+ "godi-kreuzlingen/ew-02358": {
+  "breite": 6000,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 1600",
+   "brennweite": "70 mm",
+   "uhrzeit": "19:53"
+  }
+ },
+ "godi-kreuzlingen/ew-02367": {
+  "breite": 4000,
+  "hoehe": 6000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 1000",
+   "brennweite": "103 mm",
+   "uhrzeit": "19:53"
+  }
+ },
+ "godi-kreuzlingen/ew-02400": {
+  "breite": 6000,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 4000",
+   "brennweite": "70 mm",
+   "uhrzeit": "19:54"
+  }
+ },
+ "godi-kreuzlingen/ew-02432": {
+  "breite": 6000,
+  "hoehe": 4000,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 6400",
+   "brennweite": "135 mm",
+   "uhrzeit": "20:02"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00711": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 6400",
+   "brennweite": "76 mm",
+   "uhrzeit": "21:18"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00725": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/100 s",
+   "iso": "ISO 12800",
+   "brennweite": "75 mm",
+   "uhrzeit": "21:22"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00733": {
+  "breite": 5993,
+  "hoehe": 3995,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/100 s",
+   "iso": "ISO 3200",
+   "brennweite": "140 mm",
+   "uhrzeit": "21:22"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00780": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#180808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/100 s",
+   "iso": "ISO 12800",
+   "brennweite": "154 mm",
+   "uhrzeit": "21:46"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00876": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/100 s",
+   "iso": "ISO 12800",
+   "brennweite": "45 mm",
+   "uhrzeit": "22:05"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00886": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/100 s",
+   "iso": "ISO 12800",
+   "brennweite": "45 mm",
+   "uhrzeit": "22:06"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00905": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.2",
+   "zeit": "1/25 s",
+   "iso": "ISO 12800",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:08"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00920": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/25 s",
+   "iso": "ISO 6400",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:09"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00924": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/25 s",
+   "iso": "ISO 10000",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:09"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00940": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081818",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/25 s",
+   "iso": "ISO 12800",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:11"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-00968": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/25 s",
+   "iso": "ISO 200",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:14"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01067": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 1000",
+   "brennweite": "70 mm",
+   "uhrzeit": "22:20"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01071": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 160",
+   "brennweite": "70 mm",
+   "uhrzeit": "22:20"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01095": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 3200",
+   "brennweite": "98 mm",
+   "uhrzeit": "22:22"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01096": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 1600",
+   "brennweite": "70 mm",
+   "uhrzeit": "22:22"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01101": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 6400",
+   "brennweite": "70 mm",
+   "uhrzeit": "22:24"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01105": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 4000",
+   "brennweite": "140 mm",
+   "uhrzeit": "22:24"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01108": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 5000",
+   "brennweite": "193 mm",
+   "uhrzeit": "22:24"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01112": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 12800",
+   "brennweite": "70 mm",
+   "uhrzeit": "22:25"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01138": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/15 s",
+   "iso": "ISO 160",
+   "brennweite": "70 mm",
+   "uhrzeit": "22:29"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01155": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 1000",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:30"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01159": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/30 s",
+   "iso": "ISO 320",
+   "brennweite": "50 mm",
+   "uhrzeit": "22:30"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01223": {
+  "breite": 4608,
+  "hoehe": 3072,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/30 s",
+   "iso": "ISO 8000",
+   "brennweite": "24 mm",
+   "uhrzeit": "22:33"
+  }
+ },
+ "seenachtsfest-konstanz-feuerwerk/ew-01295": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/100 s",
+   "iso": "ISO 12800",
+   "brennweite": "27 mm",
+   "uhrzeit": "22:47"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00300": {
+  "breite": 6637,
+  "hoehe": 4425,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/1000 s",
+   "iso": "ISO 320",
+   "brennweite": "112 mm",
+   "uhrzeit": "18:24"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00302": {
+  "breite": 6168,
+  "hoehe": 4112,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 160",
+   "brennweite": "84 mm",
+   "uhrzeit": "18:24"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00307": {
+  "breite": 6168,
+  "hoehe": 4112,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 125",
+   "brennweite": "107 mm",
+   "uhrzeit": "18:25"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00312": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 100",
+   "brennweite": "70 mm",
+   "uhrzeit": "18:26"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00317": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 100",
+   "brennweite": "193 mm",
+   "uhrzeit": "18:27"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00326": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#e8e8e8",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 100",
+   "brennweite": "70 mm",
+   "uhrzeit": "18:56"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00336": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 100",
+   "brennweite": "200 mm",
+   "uhrzeit": "18:57"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00350": {
+  "breite": 4520,
+  "hoehe": 3013,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 100",
+   "brennweite": "32 mm",
+   "uhrzeit": "19:16"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00358": {
+  "breite": 6548,
+  "hoehe": 4365,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 160",
+   "brennweite": "31 mm",
+   "uhrzeit": "19:16"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00365": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/500 s",
+   "iso": "ISO 100",
+   "brennweite": "70 mm",
+   "uhrzeit": "19:22"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00373": {
+  "breite": 6608,
+  "hoehe": 4405,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/500 s",
+   "iso": "ISO 100",
+   "brennweite": "87 mm",
+   "uhrzeit": "19:24"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00390": {
+  "breite": 6202,
+  "hoehe": 4135,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#483838",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/500 s",
+   "iso": "ISO 100",
+   "brennweite": "200 mm",
+   "uhrzeit": "19:34"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00477": {
+  "breite": 6292,
+  "hoehe": 4195,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#081828",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 640",
+   "brennweite": "40 mm",
+   "uhrzeit": "20:18"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00481": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#d8c8c8",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 640",
+   "brennweite": "118 mm",
+   "uhrzeit": "20:33"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00487": {
+  "breite": 6474,
+  "hoehe": 4316,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 500",
+   "brennweite": "200 mm",
+   "uhrzeit": "20:33"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00496": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#b8b8b8",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 200",
+   "brennweite": "70 mm",
+   "uhrzeit": "20:36"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00539": {
+  "breite": 4119,
+  "hoehe": 2746,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 6400",
+   "brennweite": "41 mm",
+   "uhrzeit": "20:43"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00562": {
+  "breite": 4608,
+  "hoehe": 3072,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181818",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 4000",
+   "brennweite": "39 mm",
+   "uhrzeit": "20:45"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00567": {
+  "breite": 6399,
+  "hoehe": 4266,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#281818",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 4000",
+   "brennweite": "108 mm",
+   "uhrzeit": "20:45"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00576": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 2500",
+   "brennweite": "103 mm",
+   "uhrzeit": "20:45"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00581": {
+  "breite": 6839,
+  "hoehe": 4559,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#181848",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 1600",
+   "brennweite": "125 mm",
+   "uhrzeit": "20:45"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00587": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 2500",
+   "brennweite": "70 mm",
+   "uhrzeit": "20:46"
+  }
+ },
+ "seenachtsfest-konstanz/ew-00591": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/500 s",
+   "iso": "ISO 2500",
+   "brennweite": "70 mm",
+   "uhrzeit": "20:46"
+  }
+ },
+ "start-up-gottesdienst/ew-00121": {
+  "breite": 4413,
+  "hoehe": 6619,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 500",
+   "brennweite": "154 mm",
+   "uhrzeit": "16:55"
+  }
+ },
+ "start-up-gottesdienst/ew-00125": {
+  "breite": 2850,
+  "hoehe": 4275,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/800 s",
+   "iso": "ISO 12800",
+   "brennweite": "24 mm",
+   "uhrzeit": "17:02"
+  }
+ },
+ "start-up-gottesdienst/ew-00133": {
+  "breite": 3973,
+  "hoehe": 5959,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 5000",
+   "brennweite": "200 mm",
+   "uhrzeit": "17:04"
+  }
+ },
+ "start-up-gottesdienst/ew-00140": {
+  "breite": 3726,
+  "hoehe": 5589,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 8000",
+   "brennweite": "200 mm",
+   "uhrzeit": "17:04"
+  }
+ },
+ "start-up-gottesdienst/ew-00147": {
+  "breite": 4028,
+  "hoehe": 6042,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 8000",
+   "brennweite": "200 mm",
+   "uhrzeit": "17:05"
+  }
+ },
+ "start-up-gottesdienst/ew-00152": {
+  "breite": 4595,
+  "hoehe": 6892,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 12800",
+   "brennweite": "70 mm",
+   "uhrzeit": "17:05"
+  }
+ },
+ "start-up-gottesdienst/ew-00163": {
+  "breite": 3726,
+  "hoehe": 5589,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 4000",
+   "brennweite": "200 mm",
+   "uhrzeit": "17:07"
+  }
+ },
+ "start-up-gottesdienst/ew-00180": {
+  "breite": 3726,
+  "hoehe": 5589,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 6400",
+   "brennweite": "200 mm",
+   "uhrzeit": "17:08"
+  }
+ },
+ "start-up-gottesdienst/ew-00212": {
+  "breite": 4629,
+  "hoehe": 6944,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/800 s",
+   "iso": "ISO 5000",
+   "brennweite": "200 mm",
+   "uhrzeit": "17:11"
+  }
+ },
+ "start-up-gottesdienst/ew-00252": {
+  "breite": 4262,
+  "hoehe": 6393,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/400 s",
+   "iso": "ISO 3200",
+   "brennweite": "165 mm",
+   "uhrzeit": "17:17"
+  }
+ },
+ "start-up-gottesdienst/ew-00755": {
+  "breite": 6799,
+  "hoehe": 4533,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 1600",
+   "brennweite": "105 mm",
+   "uhrzeit": "14:45"
+  }
+ },
+ "start-up-gottesdienst/ew-00762": {
+  "breite": 4089,
+  "hoehe": 6133,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 1600",
+   "brennweite": "96 mm",
+   "uhrzeit": "14:46"
+  }
+ },
+ "start-up-gottesdienst/ew-00771": {
+  "breite": 4333,
+  "hoehe": 6500,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#282848",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 1000",
+   "brennweite": "80 mm",
+   "uhrzeit": "15:03"
+  }
+ },
+ "start-up-gottesdienst/ew-00794": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 2000",
+   "brennweite": "99 mm",
+   "uhrzeit": "16:13"
+  }
+ },
+ "start-up-gottesdienst/ew-00802": {
+  "breite": 7008,
+  "hoehe": 4672,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 3200",
+   "brennweite": "32 mm",
+   "uhrzeit": "16:18"
+  }
+ },
+ "start-up-gottesdienst/ew-00815": {
+  "breite": 3969,
+  "hoehe": 5954,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/4",
+   "zeit": "1/250 s",
+   "iso": "ISO 1600",
+   "brennweite": "75 mm",
+   "uhrzeit": "16:28"
+  }
+ },
+ "start-up-gottesdienst/ew-00819": {
+  "breite": 4311,
+  "hoehe": 6466,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/1.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 250",
+   "brennweite": "50 mm",
+   "uhrzeit": "16:56"
+  }
+ },
+ "start-up-gottesdienst/ew-00840": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/160 s",
+   "iso": "ISO 1600",
+   "brennweite": "50 mm",
+   "uhrzeit": "16:58"
+  }
+ },
+ "start-up-gottesdienst/ew-00853": {
+  "breite": 4672,
+  "hoehe": 7008,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/250 s",
+   "iso": "ISO 640",
+   "brennweite": "50 mm",
+   "uhrzeit": "16:59"
+  }
+ },
+ "start-up-gottesdienst/ew-00874": {
+  "breite": 3695,
+  "hoehe": 5543,
+  "breiten": [
+   640,
+   1280,
+   1920
+  ],
+  "farbe": "#080808",
+  "belichtung": {
+   "blende": "f/2.8",
+   "zeit": "1/1000 s",
+   "iso": "ISO 4000",
+   "brennweite": "50 mm",
+   "uhrzeit": "17:05"
+  }
+ },
+ "ueber-mich/evan-winter": {
+  "breite": 1066,
+  "hoehe": 1600,
+  "breiten": [
+   640,
+   1066
+  ],
+  "farbe": "#080808",
+  "belichtung": null
+ }
+}

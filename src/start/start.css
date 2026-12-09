@@ -1,0 +1,94 @@
+@reference "../styles/index.css";
+
+/* Startseite: Regeln, die mit Tailwind-Klassen zu unübersichtlich würden.
+   ---------------------------------------------------------------------------- */
+
+/* ---------------------------------------------------------------- Hero */
+
+/* --name: Schriftgrösse des Namens. Auf dem Handy füllt WINTER (2.93em breit) die Zeile. */
+.start-hero {
+  --name: calc((100vw - 2 * var(--spacing-rand)) / 2.96);
+  --unten: calc(var(--spacing-rand) + 3.6rem);
+  --blende: min(92vw, 50svh);
+}
+@media (min-width: 768px) {
+  .start-hero {
+    --name: min(25vw, 40svh);
+    --unten: 6.5svh;
+    --blende: min(62svh, 45vw);
+  }
+}
+
+.start-wort {
+  position: absolute;
+  font-size: var(--name);
+  white-space: nowrap;
+  pointer-events: none;
+  /* Maske für das Hochfahren beim Laden; Polster, damit die Kontur nicht abgeschnitten wird */
+  overflow: clip;
+  padding: 0.05em 0.03em 0.02em;
+}
+.start-wort > span {
+  display: block;
+}
+.start-winter {
+  right: calc(var(--spacing-rand) - 0.03em);
+  bottom: var(--unten);
+}
+.start-evan {
+  left: calc(var(--spacing-rand) - 0.03em);
+  bottom: calc(var(--unten) + 0.79 * var(--name));
+}
+/* Feinere Kontur, damit das Metall dahinter sichtbar bleibt */
+.start-winter .umriss {
+  -webkit-text-stroke-width: max(1.5px, 0.0065em);
+}
+
+.start-blende {
+  position: absolute;
+  width: var(--blende);
+  height: var(--blende);
+  left: calc(50% - var(--blende) / 2);
+  top: calc(var(--spacing-kopf) + 9.25rem);
+}
+@media (min-width: 768px) {
+  .start-blende {
+    left: calc(63% - var(--blende) / 2);
+    top: calc(48% - var(--blende) / 2);
+  }
+}
+
+/* ---------------------------------------------------------------- Projekte (horizontal) */
+
+/* Bildgrösse der Tafeln. Schmal: volle Breite mit festem Verhältnis (--vm).
+   Breit: Höhe aus der Bildschirmhöhe, Breite aus dem Seitenverhältnis des Bildes (--v). */
+.start-tafelbild {
+  width: 100%;
+  aspect-ratio: var(--vm, 4 / 3);
+}
+@media (min-width: 768px) {
+  .start-tafelbild {
+    --h: clamp(11rem, 100svh - 35rem, 30rem);
+    flex: none;
+    height: var(--h);
+    width: calc(var(--h) * var(--v));
+    aspect-ratio: auto;
+  }
+  /* Hochformat steht neben dem Text und darf höher sein */
+  .start-tafelbild[data-hoch] {
+    --h: clamp(14rem, 100svh - 23rem, 40rem);
+  }
+  /* Ohne JavaScript oder mit "weniger Bewegung": normal horizontal scrollbar */
+  .start-fenster {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+  /* Gepinnt: die Spur wird per transform verschoben, das Fenster selbst scrollt nie */
+  .start-fenster.start-gepinnt {
+    overflow: clip;
+  }
+}
+
+.start-kontur-fein {
+  -webkit-text-stroke-width: 1.5px;
+}
