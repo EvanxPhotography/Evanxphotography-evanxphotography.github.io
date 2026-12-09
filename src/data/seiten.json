@@ -10,7 +10,7 @@
   "formspree": "https://formspree.io/f/xeeljpyv",
   "goatcounter": "https://evanw.goatcounter.com/count",
   "jahr": "2026",
-  "version": "2.1.2.2",
+  "version": "2.1.2.3",
   "startseite": {
     "titelbild": "felix-jaehn/ew-01821",
     "lieblingsbilder": [
@@ -40,8 +40,8 @@
       "noindex": true
     },
     "start": {
-      "titel": "Evan Winter | Fotograf am Bodensee und im Thurgau",
-      "beschreibung": "Evan Winter ist 16 und fotografiert am Bodensee und im Thurgau, meistens Konzerte und Gottesdienste in Kreuzlingen, Konstanz und Amriswil.",
+      "titel": "Evan Winter | Konzert- und Eventfotograf am Bodensee",
+      "beschreibung": "Ich fotografiere Konzerte, Events und Gottesdienste in Kreuzlingen, Konstanz und im Thurgau. Auf Wunsch auch Video. Die Bilder hast du meist nach 3 bis 7 Tagen.",
       "ogBild": "felix-jaehn/ew-01821"
     },
     "projekte": {

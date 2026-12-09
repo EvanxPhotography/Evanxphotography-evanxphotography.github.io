@@ -1,5 +1,6 @@
 /* Favicon erzeugen: eine kleine Blende, hellblau auf schwarz.
- *   node scripts/favicon.mjs   → public/favicon.svg, favicon-32.png, apple-touch-icon.png
+ *   node scripts/favicon.mjs   → public/favicon.svg, favicon-32.png, apple-touch-icon.png, favicon-192.png
+ *   (192 px für Google: SVG nimmt Google im Suchergebnis nicht, empfohlen sind mehr als 48 px)
  * Muss nur neu laufen, wenn das Zeichen geändert werden soll. */
 
 import fs from 'node:fs/promises';
@@ -17,6 +18,7 @@ ${lamellen.map((l) => `<path d="${alsPfad(l)}" fill="#89cff0" stroke="#0a0a0a" s
 await fs.writeFile('public/favicon.svg', svg);
 await sharp(Buffer.from(svg)).resize(32, 32).png().toFile('public/favicon-32.png');
 await sharp(Buffer.from(svg)).resize(180, 180).png().toFile('public/apple-touch-icon.png');
+await sharp(Buffer.from(svg)).resize(192, 192).png().toFile('public/favicon-192.png');
 console.log('Favicon geschrieben');
 
 // favicon.ico für Browser, die ohne <link rel="icon"> danach fragen: ICO-Datei mit eingebettetem PNG

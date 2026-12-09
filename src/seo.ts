@@ -3,7 +3,7 @@
  *   - beim Build (scripts/prerender.mjs) für das <head> jeder HTML-Datei
  *   - im Browser (Layout) beim Wechsel zwischen Seiten */
 
-import { projekte, projektVon, site, seitenTexte, ogBildUrl, url, bildUrl, portrait, type SeitenSchluessel } from './data';
+import { projekte, projektVon, site, seitenTexte, ogBildUrl, url, bild, bildUrl, portrait, type Bild, type SeitenSchluessel } from './data';
 import { FRAGEN } from './data/fragen';
 
 export type Kopf = {
@@ -101,6 +101,24 @@ const BILDRECHTE = {
   acquireLicensePage: absolut('/kontakt/') + '#anfrage',
 };
 
+/* Bevorzugtes Bild einer Seite für Google, z. B. für das kleine Bild neben dem Suchergebnis.
+ * Google rät zu einem grossen Foto ohne Schrift, das zur Seite passt (kein Logo).
+ * Ob es erscheint, entscheidet Google selbst. */
+function hauptbild(b: Bild) {
+  if (!b.breiten.length) return undefined;
+  const breite = b.breiten.find((x) => x >= 1920) ?? b.breiten[b.breiten.length - 1];
+  const adresse = site.website + bildUrl(b, 1920);
+  return {
+    '@type': 'ImageObject',
+    url: adresse,
+    contentUrl: adresse,
+    width: breite,
+    height: Math.round((breite * b.hoehe) / b.breite),
+    ...(b.alt ? { description: b.alt } : {}),
+    ...BILDRECHTE,
+  };
+}
+
 /** "Felix Jaehn in Konstanz 2026": Name, Ort (falls er nicht schon im Namen steht) und Jahr */
 export const projektName = (p: { titel: string; ort: string; jahr: string }) =>
   `${p.titel}${p.ort && !p.titel.includes(p.ort) ? ` in ${p.ort}` : ''} ${p.jahr}`;
@@ -146,6 +164,7 @@ export function kopfFuer(roh: string): Kopf {
           name: projekt.titel,
           description: projekt.beschreibung,
           url: absolut(pfad),
+          primaryImageOfPage: hauptbild(projekt.titelbild),
           inLanguage: 'de-CH',
           creator: PERSON_KURZ,
           ...(projekt.ort ? { contentLocation: { '@type': 'Place', name: projekt.ort } } : {}),
@@ -175,19 +194,31 @@ export function kopfFuer(roh: string): Kopf {
         inLanguage: 'de-CH',
         publisher: { '@id': PERSON_ID },
       },
+      {
+        '@type': 'WebPage',
+        '@id': `${site.website}/#startseite`,
+        url: site.website + '/',
+        name: s.titel,
+        description: s.beschreibung,
+        inLanguage: 'de-CH',
+        isPartOf: { '@id': `${site.website}/#website` },
+        about: { '@id': PERSON_ID },
+        primaryImageOfPage: hauptbild(bild(s.ogBild)),
+      },
       PERSON,
       ANGEBOT,
     );
   } else if (schluessel === 'kontakt') {
     jsonld.push(PERSON, ANGEBOT, FAQ, brotkrumen(['Kontakt', pfad]));
   } else if (schluessel === 'ueber-mich') {
-    jsonld.push({ '@type': 'ProfilePage', mainEntity: PERSON }, brotkrumen(['Über mich', pfad]));
+    jsonld.push({ '@type': 'ProfilePage', mainEntity: PERSON, primaryImageOfPage: hauptbild(bild(s.ogBild)) }, brotkrumen(['Über mich', pfad]));
   } else if (schluessel === 'projekte') {
     jsonld.push(
       {
         '@type': 'CollectionPage',
         name: 'Projekte',
         url: absolut(pfad),
+        primaryImageOfPage: hauptbild(bild(s.ogBild)),
         hasPart: projekte.map((p) => ({ '@type': 'ImageGallery', name: p.titel, url: absolut(p.pfad) })),
       },
       brotkrumen(['Projekte', pfad]),
@@ -221,6 +252,8 @@ export function kopfHtml(k: Kopf) {
     kanonisch ? `<link rel="canonical" href="${kanonisch}">` : '',
     `<link rel="icon" href="${url('favicon.svg')}" type="image/svg+xml">`,
     `<link rel="icon" href="${url('favicon-32.png')}" sizes="32x32" type="image/png">`,
+    // Für Google: SVG nimmt Google für das Zeichen im Suchergebnis nicht, und es empfiehlt mehr als 48 px
+    `<link rel="icon" href="${url('favicon-192.png')}" sizes="192x192" type="image/png">`,
     `<link rel="apple-touch-icon" href="${url('apple-touch-icon.png')}">`,
     `<meta property="og:type" content="${k.typ}">`,
     `<meta property="og:site_name" content="${esc(site.marke)}">`,
