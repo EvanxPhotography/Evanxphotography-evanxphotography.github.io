@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Name, Kontakt und Texte für Titel und Vorschau jeder Seite. Beschreibungen sollten 140 bis 160 Zeichen lang sein. weiterleitungen: alte Adressen der früheren Website und wohin sie jetzt führen.",
+  "_hinweis": "Name, Kontakt und Texte für Titel und Vorschau jeder Seite. Beschreibungen sollten 140 bis 160 Zeichen lang sein. weiterleitungen: alte Adressen der früheren Website und wohin sie jetzt führen. goatcounter: Adresse für die Besucherstatistik, leer = keine Statistik.",
   "website": "https://evanxphotography.com",
   "marke": "evanxphotography",
   "name": "Evan Winter",
@@ -8,6 +8,7 @@
   "instagramName": "@evanxphotography",
   "whatsapp": "",
   "formspree": "https://formspree.io/f/xeeljpyv",
+  "goatcounter": "https://evanw.goatcounter.com/count",
   "jahr": "2026",
   "startseite": {
     "titelbild": "felix-jaehn/ew-01821",

@@ -29,13 +29,19 @@ const schrift = assets.find((d) => /^archivo-latin-wdth-normal.*\.woff2$/.test(d
 const vorladen = schrift ? `<link rel="preload" href="${BASIS}assets/${schrift}" as="font" type="font/woff2" crossorigin>` : '';
 if (!schrift) console.warn('! Schriftdatei zum Vorladen nicht gefunden');
 
+// Besucherstatistik (GoatCounter, ohne Cookies). public/goatcounter.js ist eine unveränderte Kopie
+// von https://gc.zgo.at/count.js; die Adresse /count bleibt laut GoatCounter dauerhaft kompatibel.
+// Der Zähler zählt den ersten Aufruf selbst, Seitenwechsel danach zählt src/lib/statistik.ts.
+// Auf localhost zählt er nicht. Nur im Build, nicht in "npm run dev".
+const zaehler = site.goatcounter ? `<script data-goatcounter="${site.goatcounter}" async src="${BASIS}goatcounter.js"></script>\n  ` : '';
+
 const datei = (route) => (route === '/' ? 'index.html' : route === '/404' ? '404.html' : path.join(route, 'index.html'));
 
 let anzahl = 0;
 for (const route of ROUTEN) {
   const html = render(route);
   const kopf = kopfHtml(kopfFuer(route));
-  const seite = vorlage.replace('<!--kopf-->', `${kopf}\n    ${vorladen}`).replace('<!--app-->', html);
+  const seite = vorlage.replace('<!--kopf-->', `${kopf}\n    ${vorladen}`).replace('<!--app-->', html).replace('</body>', `${zaehler}</body>`);
   const ziel = path.join(DIST, datei(route));
   await fs.mkdir(path.dirname(ziel), { recursive: true });
   await fs.writeFile(ziel, seite);

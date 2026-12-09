@@ -1,6 +1,6 @@
 /* Rahmen jeder Seite: Lader, Kopfzeile, Menü, Inhalt, Footer, Cursor, Körnung.
  * Startet das weiche Scrollen (Lenis) und kümmert sich beim Seitenwechsel um
- * Titel, Scroll-Position und Fokus. */
+ * Titel, Scroll-Position, Fokus und Besucherstatistik. */
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Outlet, useLocation } from 'react-router';
@@ -15,6 +15,7 @@ import Sicher from './components/Sicher';
 import { gsap, ScrollTrigger, lenisSetzen, wenigerBewegung, nachObenSpringen, imBrowser } from './lib/bewegung';
 import { kopfFuer, kopfAnwenden } from './seo';
 import { restLaden } from './lib/vorladen';
+import { seiteGezeigt } from './lib/statistik';
 
 const useIsoLayoutEffect = imBrowser ? useLayoutEffect : useEffect;
 
@@ -53,6 +54,11 @@ export default function Layout() {
     requestAnimationFrame(() => ScrollTrigger.refresh());
     // übrige Bilder der neuen Seite still nachladen
     restLaden();
+  }, [pathname]);
+
+  // Besucherstatistik: läuft nach dem Effekt oben, Titel und kanonische Adresse stimmen also schon
+  useEffect(() => {
+    seiteGezeigt(pathname);
   }, [pathname]);
 
   // Beim ersten Aufruf mit #anker (z. B. /kontakt/#anfrage) dorthin

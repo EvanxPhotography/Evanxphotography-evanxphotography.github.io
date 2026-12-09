@@ -134,6 +134,8 @@ export const site = {
   /** leer = WhatsApp wird nirgends angezeigt */
   whatsapp: seitenJson.whatsapp,
   formspree: seitenJson.formspree,
+  /** leer = keine Besucherstatistik (Zähler und Abschnitt in der Datenschutzerklärung fallen weg) */
+  goatcounter: seitenJson.goatcounter,
   jahr: seitenJson.jahr,
 };
 
