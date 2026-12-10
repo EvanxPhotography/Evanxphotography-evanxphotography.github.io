@@ -6,7 +6,7 @@ import { projekte } from '../data';
 
 // Orte in dieser Reihenfolge, aber nur, wenn es dort wirklich ein Projekt gibt; dazu die Themen
 const orte = ['Kreuzlingen', 'Konstanz', 'Amriswil'].filter((o) => projekte.some((p) => p.ort === o));
-const themen = ['Konzerte', 'Festivals', 'Gottesdienste'];
+const themen = ['Konzerte', 'Festivals', 'Events'];
 
 /** Trennzeichen: kleines Achteck mit Öffnung, wie eine geschlossene Blende */
 function Trenner({ className = '' }: { className?: string }) {

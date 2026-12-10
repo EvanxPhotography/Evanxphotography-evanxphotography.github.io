@@ -155,7 +155,7 @@ export default function ProjektStrecke() {
                 Pro&shy;jekte
               </h2>
               <p className="mt-6 max-w-[26ch] text-[clamp(1.15rem,1.5vw,1.45rem)] leading-snug [font-stretch:95%]">
-                {projekte.length} Projekte{jahre.length === 1 ? ` aus ${jahre[0]}` : ''}. Konzerte und Feste am Bodensee, Gottesdienste im Thurgau.
+                {projekte.length} Projekte{jahre.length === 1 ? ` aus ${jahre[0]}` : ''}. Konzerte, Festivals und Events am Bodensee und im Thurgau.
               </p>
             </div>
             {/* Übersicht wie eine Startliste: Nummer, Name, Ort */}

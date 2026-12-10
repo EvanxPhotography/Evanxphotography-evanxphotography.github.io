@@ -57,8 +57,8 @@ const PERSON = {
   url: site.website + '/',
   image: site.website + bildUrl(portrait, 1280),
   jobTitle: 'Fotograf',
-  description: 'Fotograf am Bodensee und im Thurgau. Fotografiert Konzerte, Festivals und Gottesdienste, meistens in Kreuzlingen, Konstanz und Amriswil.',
-  knowsAbout: ['Konzertfotografie', 'Eventfotografie', 'Festivals', 'Gottesdienste', 'Video', 'Livestream'],
+  description: 'Fotograf am Bodensee und im Thurgau. Fotografiert Konzerte, Festivals und Events, meistens in Kreuzlingen, Konstanz und Amriswil.',
+  knowsAbout: ['Konzertfotografie', 'Eventfotografie', 'Festivals', 'Video', 'Livestream'],
   email: `mailto:${site.email}`,
   sameAs: [site.instagram],
 };
@@ -70,10 +70,10 @@ const PERSON_KURZ = { '@type': 'Person', '@id': PERSON_ID, name: site.name, url:
 const ANGEBOT = {
   '@type': 'Service',
   '@id': `${site.website}/#angebot`,
-  name: 'Fotos für Konzerte, Festivals, Events und Gottesdienste',
+  name: 'Fotos für Konzerte, Festivals und Events',
   serviceType: 'Event- und Konzertfotografie',
   description:
-    'Fotos für Konzerte, Festivals, Events und Gottesdienste, auf Wunsch auch Video. Unverbindliches Angebot je nach Anlass und Aufwand, die fertigen Bilder kommen in der Regel 3 bis 7 Tage nach dem Anlass über einen Download-Link.',
+    'Fotos für Konzerte, Festivals und Events, auf Wunsch auch Video. Unverbindliches Angebot je nach Anlass und Aufwand, die fertigen Bilder kommen in der Regel 3 bis 7 Tage nach dem Anlass über einen Download-Link.',
   provider: { '@id': PERSON_ID },
   areaServed: [
     { '@type': 'City', name: 'Kreuzlingen' },

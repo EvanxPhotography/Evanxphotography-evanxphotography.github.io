@@ -33,7 +33,7 @@ export const FRAGEN: Frage[] = [
   {
     id: 'video',
     frage: 'Machst du auch Videos?',
-    antwort: 'Ja, zum Beispiel für Events und Social Media. Bei Gottesdiensten mache ich teilweise auch den Livestream.',
+    antwort: 'Ja, zum Beispiel für Events und Social Media. Bei manchen Anlässen mache ich auch den Livestream.',
   },
   {
     id: 'social',

@@ -168,7 +168,7 @@ export default function Formular() {
         </Feld>
 
         <Feld nummer="04" id="f-anlass" label="Anlass">
-          <input id="f-anlass" name="anlass" type="text" placeholder="z. B. Konzert, Fest, Gottesdienst" className={feldKlassen} />
+          <input id="f-anlass" name="anlass" type="text" placeholder="z. B. Konzert, Festival, Vereinsfest" className={feldKlassen} />
         </Feld>
 
         <Feld nummer="05" id="f-nachricht" label="Nachricht" pflicht fehler={fehler.message} feld="message" breit>

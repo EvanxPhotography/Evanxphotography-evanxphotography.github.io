@@ -15,7 +15,7 @@ const KENNZAHLEN = [
   { name: 'Jahr', wert: site.jahr },
 ];
 
-const AUSSAGE = 'Ich fotografiere Konzerte, Festivals und Gottesdienste am Bodensee und im Thurgau.';
+const AUSSAGE = 'Ich fotografiere Konzerte, Festivals und Events am Bodensee und im Thurgau.';
 
 export default function Profil() {
   return (
@@ -34,7 +34,7 @@ export default function Profil() {
           <p className="col-span-12 text-[clamp(2.1rem,5.4vw,6.2rem)] leading-[0.98] font-extrabold tracking-[-0.022em] [font-stretch:72%] lg:col-span-11">
             <span className="sr-only">{AUSSAGE}</span>
             <Reveal as="span" art="woerter" className="block" aria-hidden="true">
-              Ich fotografiere <span className="text-eis">Konzerte</span>, <span className="text-eis">Festivals</span> und <span className="text-eis">Gottesdienste</span>{' '}
+              Ich fotografiere <span className="text-eis">Konzerte</span>, <span className="text-eis">Festivals</span> und <span className="text-eis">Events</span>{' '}
               am Bodensee und im Thurgau.
             </Reveal>
           </p>

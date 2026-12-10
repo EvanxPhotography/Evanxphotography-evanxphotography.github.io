@@ -62,7 +62,7 @@ export default function Projekte() {
         <div data-kopf-linie="" className="mt-8 h-px bg-weiss sm:mt-12" aria-hidden="true" />
         <div className="rand grid grid-cols-12 gap-x-4 gap-y-8 py-8 sm:py-10">
           <p data-kopf-teil="" className="col-span-12 text-[length:var(--text-lead)] leading-[1.25] [font-stretch:92%] md:col-span-7 lg:col-span-6">
-            {anzahlWort} Projekte aus dem Jahr {jahre.join(' und ')}. Konzerte und Feste am Bodensee, Gottesdienste im Thurgau.
+            {anzahlWort} Projekte aus dem Jahr {jahre.join(' und ')}. Konzerte, Festivals und Events am Bodensee und im Thurgau.
           </p>
           <dl data-kopf-teil="" className="label col-span-12 grid grid-cols-2 gap-x-4 gap-y-4 self-end sm:grid-cols-4 md:col-span-5 md:col-start-8 md:grid-cols-2 lg:col-span-4 lg:col-start-9">
             <Angabe name="Projekte" wert={zweistellig(projekte.length)} />

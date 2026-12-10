@@ -10,13 +10,13 @@
   "formspree": "https://formspree.io/f/xeeljpyv",
   "goatcounter": "https://evanw.goatcounter.com/count",
   "jahr": "2026",
-  "version": "2.1.2.3",
+  "version": "2.1.2.4",
   "startseite": {
     "titelbild": "felix-jaehn/ew-01821",
     "lieblingsbilder": [
       "felix-jaehn/ew-01643",
-      "godi-amriswil/ew-08336",
-      "godi-amriswil/ew-08656",
+      "fantastical-kreuzlingen/ew-01300",
+      "fantastical-kreuzlingen/ew-01462",
       "seenachtsfest-konstanz/ew-00326",
       "seenachtsfest-konstanz-feuerwerk/ew-00968"
     ]
@@ -41,28 +41,28 @@
     },
     "start": {
       "titel": "Evan Winter | Konzert- und Eventfotograf am Bodensee",
-      "beschreibung": "Ich fotografiere Konzerte, Events und Gottesdienste in Kreuzlingen, Konstanz und im Thurgau. Auf Wunsch auch Video. Die Bilder hast du meist nach 3 bis 7 Tagen.",
+      "beschreibung": "Ich fotografiere Konzerte, Festivals und Events in Kreuzlingen, Konstanz und im Thurgau. Auf Wunsch auch Video. Die Bilder hast du meist nach 3 bis 7 Tagen.",
       "ogBild": "felix-jaehn/ew-01821"
     },
     "projekte": {
       "titel": "Projekte | Evan Winter, Fotograf am Bodensee",
-      "beschreibung": "Alle Fotoprojekte von Evan Winter aus dem Jahr 2026: Felix Jaehn, Seenachtsfest Konstanz, Fantastical Kreuzlingen und Gottesdienste im Thurgau.",
+      "beschreibung": "Alle Fotoprojekte von Evan Winter aus dem Jahr 2026: Felix Jaehn, Fantastical Kreuzlingen, Seenachtsfest Konstanz und weitere Events im Thurgau.",
       "ogBild": "seenachtsfest-konstanz-feuerwerk/ew-01067"
     },
     "bilder": {
       "titel": "Alle Bilder | Evan Winter, Fotograf am Bodensee",
-      "beschreibung": "Alle Bilder aus den Projekten von Evan Winter: Konzerte und Feste am Bodensee, Gottesdienste im Thurgau.",
+      "beschreibung": "Alle Bilder aus den Projekten von Evan Winter: Konzerte, Festivals und Events am Bodensee und im Thurgau.",
       "ogBild": "fantastical-kreuzlingen/ew-09972"
     },
     "ueber-mich": {
       "titel": "Über mich | Evan Winter, Fotograf am Bodensee",
-      "beschreibung": "Evan Winter ist 16 und fotografiert seit ein paar Jahren, meistens an Konzerten und in Gottesdiensten am Bodensee. Daneben macht er eine Informatik-Ausbildung.",
+      "beschreibung": "Evan Winter ist 16 und fotografiert seit ein paar Jahren, meistens an Konzerten und Events am Bodensee. Daneben macht er eine Informatik-Ausbildung.",
       "ogBild": "ueber-mich/evan-winter"
     },
     "kontakt": {
       "titel": "Kontakt und Anfrage | Evan Winter, Fotograf am Bodensee",
       "beschreibung": "Du brauchst Fotos für einen Anlass in Kreuzlingen, Konstanz, Amriswil oder Umgebung? Schreib Evan Winter über das Formular, per E-Mail oder auf Instagram.",
-      "ogBild": "godi-kreuzlingen/ew-02095"
+      "ogBild": "seenachtsfest-konstanz/ew-00307"
     },
     "impressum": {
       "titel": "Impressum | Evan Winter",

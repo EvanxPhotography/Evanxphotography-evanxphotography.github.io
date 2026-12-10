@@ -28,7 +28,7 @@ const verhaeltnis = (() => {
 const TEXTE = [
   {
     titel: 'Unterwegs',
-    text: 'Meistens bin ich mit der Kamera an Konzerten und Festivals oder in Gottesdiensten unterwegs, rund um Kreuzlingen, Konstanz und Amriswil. Manchmal filme ich auch oder mache den Livestream.',
+    text: 'Meistens bin ich mit der Kamera an Konzerten, Festivals und anderen Events unterwegs, rund um Kreuzlingen, Konstanz und Amriswil. Manchmal filme ich auch oder mache den Livestream.',
   },
   {
     titel: 'Daneben',
@@ -119,7 +119,7 @@ export default function UeberMich() {
           </Zeile>
           <Zeile nr="03" begriff="Schwerpunkte">
             <span className="flex flex-wrap gap-2">
-              {['Konzerte', 'Festivals', 'Gottesdienste'].map((s) => (
+              {['Konzerte', 'Festivals', 'Events'].map((s) => (
                 <span key={s} className="label border-2 border-weiss px-3 py-2 text-weiss">
                   {s}
                 </span>

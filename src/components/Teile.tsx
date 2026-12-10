@@ -1,6 +1,6 @@
 /* Kleine gemeinsame Teile: Navigation, nummerierter Abschnittskopf. */
 
-import { projekte, favoriten, portrait, type Bild } from '../data';
+import { projekte, favoriten, portrait, bild, seitenTexte, type Bild } from '../data';
 
 export type NavEintrag = { nr: string; name: string; pfad: string; bild: Bild };
 
@@ -10,7 +10,7 @@ export const NAVIGATION: NavEintrag[] = [
   { nr: '02', name: 'Projekte', pfad: '/projekte/', bild: projekte[0].titelbild },
   { nr: '03', name: 'Bilder', pfad: '/bilder/', bild: projekte[1].titelbild },
   { nr: '04', name: 'Über mich', pfad: '/ueber-mich/', bild: portrait },
-  { nr: '05', name: 'Kontakt', pfad: '/kontakt/', bild: projekte[4].titelbild },
+  { nr: '05', name: 'Kontakt', pfad: '/kontakt/', bild: bild(seitenTexte.kontakt.ogBild) },
 ];
 
 /** Nummerierter Kopf eines Abschnitts: "02 ——— PROJEKTE ……… 6 Einträge" */

@@ -237,106 +237,6 @@
       ]
     },
     {
-      "slug": "start-up-gottesdienst",
-      "titel": "Start-up Gottesdienst",
-      "jahr": "2026",
-      "datum": "1. und 29. März 2026",
-      "ort": "",
-      "kategorie": "Gottesdienst",
-      "kurztext": "Zwei Start-up Gottesdienste im März 2026.",
-      "beschreibung": "Fotos von zwei Start-up Gottesdiensten im März 2026, mit Band und Leuten vorne am Mikrofon. Von Evan Winter.",
-      "story": [
-        "Den Start-up Gottesdienst habe ich im März 2026 zweimal fotografiert, am 1. und am 29. März. Auf den Bildern sind die Band und die Leute, die vorne gesprochen haben."
-      ],
-      "todo": [
-        "In welcher Kirche bzw. in welchem Ort findet der Start-up Gottesdienst statt? Danach Feld 'ort' ausfüllen.",
-        "Auf der alten Startseite stand '2024-2026'. Die Fotos hier sind alle vom März 2026. Wenn du schon seit 2024 dabei bist, kannst du das im Story-Text ergänzen."
-      ],
-      "titelbild": {
-        "bild": "start-up-gottesdienst/ew-00802",
-        "alt": "Volle Kirche von hinten, vorne spielt die Band vor dem Kirchenfenster in blauem Licht."
-      },
-      "vorschaubild": "start-up-gottesdienst/ew-00212",
-      "bilder": [
-        {
-          "bild": "start-up-gottesdienst/ew-00121",
-          "alt": "Vier Personen stehen draussen auf dem Rasen und reden."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00125",
-          "alt": "Blick von der Empore in die Kirche: Bänke, vorne die Bühne in blauem Licht."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00133",
-          "alt": "Frau im gestreiften Pullover spricht mit Mikrofon vor einer blauen Wand."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00140",
-          "alt": "Junge Frau spricht mit Mikrofon auf der Bühne."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00147",
-          "alt": "Frau im gestreiften Pullover liest mit Mikrofon von einem Zettel ab."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00152",
-          "alt": "Zwei Frauen unterhalten sich in der Kirchenbank."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00163",
-          "alt": "Sängerin am Mikrofon in blauem Licht."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00180",
-          "alt": "Junger Mann singt am Keyboard."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00212",
-          "alt": "Bassist singt ins Mikrofon, warmes Licht von Glühbirnen."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00252",
-          "alt": "Frau im gestreiften Pullover mit Mikrofon und Zettel in der Hand."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00755",
-          "alt": "Sänger zwischen leuchtenden Glühbirnen, hinter ihm eine Keyboarderin."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00762",
-          "alt": "Sänger am Mikrofon, vorne unscharfe Glühbirnen."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00771",
-          "alt": "Sänger vor einem bunten Kirchenfenster in blauem Licht."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00794",
-          "alt": "Bassist zwischen Glühbirnen vor dem Kirchenfenster."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00815",
-          "alt": "Mann spricht mit Mikrofon und hebt eine Hand, hinter ihm das Kirchenfenster."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00819",
-          "alt": "Burger-Pattys auf einer Grillplatte, eine Hand im Handschuh wendet sie."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00840",
-          "alt": "Burger-Brötchen mit Sauce und Käse liegen zum Belegen bereit."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00853",
-          "alt": "Pattys auf der Grillplatte, einer wird mit dem Spachtel gewendet."
-        },
-        {
-          "bild": "start-up-gottesdienst/ew-00874",
-          "alt": "Hände in schwarzen Handschuhen halten einen fertigen Burger."
-        }
-      ]
-    },
-    {
       "slug": "seenachtsfest-konstanz",
       "titel": "Seenachtsfest Konstanz",
       "jahr": "2026",
@@ -925,6 +825,106 @@
         {
           "bild": "godi-amriswil/ew-08957",
           "alt": "Nahaufnahme: Jemand siebt Puderzucker über eine Waffel mit Schokoladensauce."
+        }
+      ]
+    },
+    {
+      "slug": "start-up-gottesdienst",
+      "titel": "Start-up Gottesdienst",
+      "jahr": "2026",
+      "datum": "1. und 29. März 2026",
+      "ort": "",
+      "kategorie": "Gottesdienst",
+      "kurztext": "Zwei Start-up Gottesdienste im März 2026.",
+      "beschreibung": "Fotos von zwei Start-up Gottesdiensten im März 2026, mit Band und Leuten vorne am Mikrofon. Von Evan Winter.",
+      "story": [
+        "Den Start-up Gottesdienst habe ich im März 2026 zweimal fotografiert, am 1. und am 29. März. Auf den Bildern sind die Band und die Leute, die vorne gesprochen haben."
+      ],
+      "todo": [
+        "In welcher Kirche bzw. in welchem Ort findet der Start-up Gottesdienst statt? Danach Feld 'ort' ausfüllen.",
+        "Auf der alten Startseite stand '2024-2026'. Die Fotos hier sind alle vom März 2026. Wenn du schon seit 2024 dabei bist, kannst du das im Story-Text ergänzen."
+      ],
+      "titelbild": {
+        "bild": "start-up-gottesdienst/ew-00802",
+        "alt": "Volle Kirche von hinten, vorne spielt die Band vor dem Kirchenfenster in blauem Licht."
+      },
+      "vorschaubild": "start-up-gottesdienst/ew-00212",
+      "bilder": [
+        {
+          "bild": "start-up-gottesdienst/ew-00121",
+          "alt": "Vier Personen stehen draussen auf dem Rasen und reden."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00125",
+          "alt": "Blick von der Empore in die Kirche: Bänke, vorne die Bühne in blauem Licht."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00133",
+          "alt": "Frau im gestreiften Pullover spricht mit Mikrofon vor einer blauen Wand."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00140",
+          "alt": "Junge Frau spricht mit Mikrofon auf der Bühne."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00147",
+          "alt": "Frau im gestreiften Pullover liest mit Mikrofon von einem Zettel ab."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00152",
+          "alt": "Zwei Frauen unterhalten sich in der Kirchenbank."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00163",
+          "alt": "Sängerin am Mikrofon in blauem Licht."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00180",
+          "alt": "Junger Mann singt am Keyboard."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00212",
+          "alt": "Bassist singt ins Mikrofon, warmes Licht von Glühbirnen."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00252",
+          "alt": "Frau im gestreiften Pullover mit Mikrofon und Zettel in der Hand."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00755",
+          "alt": "Sänger zwischen leuchtenden Glühbirnen, hinter ihm eine Keyboarderin."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00762",
+          "alt": "Sänger am Mikrofon, vorne unscharfe Glühbirnen."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00771",
+          "alt": "Sänger vor einem bunten Kirchenfenster in blauem Licht."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00794",
+          "alt": "Bassist zwischen Glühbirnen vor dem Kirchenfenster."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00815",
+          "alt": "Mann spricht mit Mikrofon und hebt eine Hand, hinter ihm das Kirchenfenster."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00819",
+          "alt": "Burger-Pattys auf einer Grillplatte, eine Hand im Handschuh wendet sie."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00840",
+          "alt": "Burger-Brötchen mit Sauce und Käse liegen zum Belegen bereit."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00853",
+          "alt": "Pattys auf der Grillplatte, einer wird mit dem Spachtel gewendet."
+        },
+        {
+          "bild": "start-up-gottesdienst/ew-00874",
+          "alt": "Hände in schwarzen Handschuhen halten einen fertigen Burger."
         }
       ]
     }
